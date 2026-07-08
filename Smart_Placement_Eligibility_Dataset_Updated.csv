@@ -1,0 +1,1051 @@
+Student_ID,CGPA,Python,Java,SQL,DSA,Communication,Projects,Internship,Aptitude,Certifications,Domain,Company,Role,Eligible
+ST0001,6.78,49,83,69,Intermediate,55,5,0,54,5,Web,Wipro,Data Analyst,1
+ST0002,9.87,72,73,86,Intermediate,88,5,2,68,2,Web,Infosys,Tester,1
+ST0003,7.09,94,100,67,Advanced,52,5,2,55,3,Web,Wipro,AI Engineer,1
+ST0004,5.83,49,76,80,Intermediate,81,0,0,89,1,Data,Wipro,Developer,1
+ST0005,7.7,69,60,50,Beginner,68,1,0,76,2,Data,TCS,Developer,1
+ST0006,5.81,85,89,69,Advanced,66,3,1,81,3,Web,Wipro,AI Engineer,1
+ST0007,7.65,63,94,58,Intermediate,75,3,2,48,5,Cloud,Wipro,AI Engineer,1
+ST0008,9.22,100,60,63,Intermediate,55,5,1,68,4,Data,TCS,AI Engineer,1
+ST0009,9.8,43,87,90,Intermediate,65,5,2,49,0,AI,Amazon,Cloud Engineer,1
+ST0010,6.2,65,94,44,Intermediate,64,3,1,45,5,Data,Wipro,Cloud Engineer,1
+ST0011,8.33,97,92,69,Advanced,56,0,0,46,5,Cloud,Wipro,Data Analyst,1
+ST0012,7.27,44,60,61,Beginner,88,3,0,87,5,Cloud,TCS,Tester,1
+ST0013,7.5,74,49,100,Intermediate,80,1,2,60,1,Cyber,Infosys,AI Engineer,1
+ST0014,8.91,43,99,91,Intermediate,73,3,1,43,1,Web,Wipro,Cloud Engineer,1
+ST0015,6.69,80,51,45,Beginner,59,0,1,45,3,Data,Wipro,Cloud Engineer,1
+ST0016,7.81,82,97,56,Intermediate,61,0,0,61,3,Data,Wipro,Data Analyst,1
+ST0017,7.04,66,70,70,Intermediate,84,5,0,67,5,Data,TCS,Cloud Engineer,1
+ST0018,9.12,75,90,97,Advanced,88,1,0,82,5,Cyber,Infosys,Data Analyst,1
+ST0019,6.92,92,100,86,Advanced,97,5,2,40,2,Web,Wipro,Data Analyst,1
+ST0020,7.7,60,47,90,Intermediate,93,3,1,86,4,AI,Infosys,Data Analyst,1
+ST0021,8.29,80,77,46,Intermediate,52,1,2,66,1,Cyber,TCS,AI Engineer,1
+ST0022,7.16,62,53,100,Intermediate,62,5,2,63,0,Data,Wipro,Tester,1
+ST0023,9.45,72,92,95,Advanced,57,5,1,69,5,Cloud,Amazon,Tester,1
+ST0024,7.05,74,67,73,Intermediate,98,2,0,69,1,Cloud,TCS,Data Analyst,1
+ST0025,7.93,50,74,67,Intermediate,74,2,2,83,5,Cloud,TCS,AI Engineer,1
+ST0026,9.63,97,94,46,Intermediate,55,0,0,41,5,Cyber,Wipro,Developer,1
+ST0027,7.68,88,79,99,Advanced,84,0,2,72,3,Cyber,Infosys,Tester,1
+ST0028,9.25,53,54,89,Intermediate,79,4,1,52,0,Cloud,Infosys,Tester,1
+ST0029,9.76,98,69,66,Intermediate,91,5,2,40,3,Data,Wipro,AI Engineer,1
+ST0030,6.75,96,82,56,Intermediate,69,3,2,40,1,Cloud,Wipro,Developer,1
+ST0031,5.62,90,63,93,Advanced,83,5,2,61,2,Web,Wipro,Cloud Engineer,1
+ST0032,6.56,65,52,79,Intermediate,91,3,0,67,4,Web,Wipro,Data Analyst,1
+ST0033,7.27,60,73,50,Intermediate,77,1,0,91,5,Web,TCS,Developer,1
+ST0034,8.28,90,65,93,Advanced,98,5,1,50,4,Data,Infosys,Developer,1
+ST0035,5.91,67,40,80,Intermediate,99,4,0,79,0,Cyber,Wipro,AI Engineer,1
+ST0036,7.18,87,86,48,Intermediate,79,5,2,51,2,Web,Wipro,Tester,1
+ST0037,6.35,93,55,86,Intermediate,99,3,1,43,5,Data,Wipro,Data Analyst,1
+ST0038,8.26,80,77,95,Advanced,56,0,1,47,4,AI,Wipro,Tester,1
+ST0039,6.65,51,45,44,Beginner,81,2,0,46,3,Cloud,Wipro,Cloud Engineer,1
+ST0040,5.82,80,44,53,Beginner,93,3,1,80,2,Cloud,Wipro,Data Analyst,1
+ST0041,6.81,97,51,82,Intermediate,86,5,2,47,0,Data,Wipro,Cloud Engineer,1
+ST0042,9.88,78,74,40,Intermediate,60,4,2,99,2,AI,TCS,AI Engineer,1
+ST0043,5.63,41,73,72,Intermediate,98,1,0,47,2,Web,Wipro,Tester,1
+ST0044,6.11,45,86,84,Intermediate,58,2,1,52,3,AI,Wipro,AI Engineer,1
+ST0045,8.37,69,87,91,Advanced,81,3,2,99,3,Web,Infosys,Data Analyst,1
+ST0046,6.37,94,96,85,Advanced,67,3,0,90,4,Cyber,Wipro,Data Analyst,1
+ST0047,8.99,86,71,67,Intermediate,78,3,2,57,5,Data,Wipro,Developer,1
+ST0048,8.17,67,52,76,Intermediate,72,2,2,68,0,Web,TCS,AI Engineer,1
+ST0049,6.61,66,58,78,Intermediate,91,4,1,41,3,AI,Wipro,Tester,1
+ST0050,7.39,51,62,55,Beginner,54,1,2,63,2,Web,Wipro,Developer,1
+ST0051,5.54,84,40,85,Intermediate,71,1,1,90,4,Data,Wipro,AI Engineer,1
+ST0052,5.79,58,78,53,Intermediate,83,1,0,57,4,Cyber,Wipro,AI Engineer,1
+ST0053,9.43,66,83,88,Intermediate,77,2,1,52,1,AI,Infosys,Cloud Engineer,1
+ST0054,5.71,57,66,47,Beginner,57,3,0,60,4,Cyber,Wipro,Data Analyst,1
+ST0055,8.04,58,41,81,Intermediate,100,4,0,58,3,Web,Infosys,Developer,1
+ST0056,9.44,98,73,42,Intermediate,71,5,0,70,0,AI,TCS,Tester,1
+ST0057,6.71,88,62,65,Intermediate,55,4,1,79,3,AI,Wipro,Tester,1
+ST0058,8.56,69,71,94,Intermediate,91,0,1,46,4,AI,Infosys,Developer,1
+ST0059,9.13,48,46,60,Beginner,94,5,1,50,1,AI,Wipro,Tester,1
+ST0060,9.09,74,40,99,Intermediate,94,0,1,47,0,AI,Infosys,Developer,1
+ST0061,6.66,84,79,90,Advanced,74,2,2,99,1,Web,Wipro,Cloud Engineer,1
+ST0062,6.03,60,95,49,Intermediate,98,4,1,68,5,AI,Wipro,AI Engineer,1
+ST0063,6.56,70,82,71,Intermediate,67,2,2,54,3,AI,Wipro,Tester,1
+ST0064,8.63,62,75,93,Intermediate,65,5,2,94,5,Web,Amazon,Developer,1
+ST0065,9.78,43,53,40,Beginner,92,1,1,52,3,Cloud,Wipro,Tester,1
+ST0066,6.42,77,88,73,Intermediate,82,2,1,69,5,Web,Wipro,Developer,1
+ST0067,9.52,54,98,63,Intermediate,74,3,2,52,4,Cloud,Wipro,Developer,1
+ST0068,6.72,50,83,59,Intermediate,86,5,0,69,1,AI,Wipro,Data Analyst,1
+ST0069,5.57,69,51,57,Beginner,51,3,2,68,4,Data,Wipro,Developer,1
+ST0070,9.58,45,62,67,Beginner,63,1,1,67,4,Cyber,TCS,Developer,1
+ST0071,7.44,63,46,43,Beginner,91,3,2,52,3,Data,Wipro,Cloud Engineer,1
+ST0072,6.28,57,73,78,Intermediate,81,4,1,83,0,AI,Wipro,Developer,1
+ST0073,6.47,43,97,42,Intermediate,86,2,0,74,0,AI,Wipro,Data Analyst,1
+ST0074,9.38,84,85,65,Intermediate,75,3,0,86,1,Data,TCS,Data Analyst,1
+ST0075,6.25,53,62,80,Intermediate,68,5,2,86,2,AI,Wipro,Data Analyst,1
+ST0076,7.71,84,79,70,Intermediate,97,2,2,50,1,Data,Wipro,Data Analyst,1
+ST0077,6.32,97,69,49,Intermediate,50,5,1,61,3,AI,Wipro,Tester,1
+ST0078,9.38,50,83,88,Intermediate,50,4,1,77,3,AI,Amazon,Data Analyst,1
+ST0079,7.58,42,92,41,Beginner,86,5,1,73,1,Cyber,TCS,Data Analyst,1
+ST0080,8.91,46,59,91,Intermediate,97,2,1,87,3,Data,Infosys,Tester,1
+ST0081,8.42,56,63,69,Intermediate,50,2,1,61,5,Cyber,Wipro,Cloud Engineer,1
+ST0082,6.0,83,73,86,Advanced,90,0,0,94,3,Web,Wipro,Tester,1
+ST0083,7.69,55,76,87,Intermediate,94,3,1,87,1,AI,Infosys,Cloud Engineer,1
+ST0084,8.31,57,96,80,Intermediate,93,4,1,51,4,Data,Amazon,Tester,1
+ST0085,7.22,66,100,57,Intermediate,69,1,0,73,4,Data,TCS,Developer,1
+ST0086,7.41,69,76,90,Intermediate,100,2,1,40,0,Cloud,Wipro,Cloud Engineer,1
+ST0087,8.5,73,58,79,Intermediate,85,5,0,71,2,Data,Infosys,Tester,1
+ST0088,5.57,42,53,58,Beginner,87,0,0,59,3,AI,Wipro,Tester,0
+ST0089,8.41,40,43,56,Beginner,58,2,1,82,4,Cyber,TCS,Developer,1
+ST0090,8.64,49,86,52,Intermediate,77,4,0,54,2,AI,Amazon,Tester,1
+ST0091,6.59,83,80,64,Intermediate,77,3,0,98,2,Data,Wipro,Tester,1
+ST0092,6.26,67,83,96,Advanced,70,4,0,89,5,Web,Wipro,Data Analyst,1
+ST0093,7.33,52,59,59,Beginner,55,2,2,69,5,Cyber,TCS,Cloud Engineer,1
+ST0094,8.94,93,67,46,Intermediate,58,4,1,60,5,Cyber,Wipro,Cloud Engineer,1
+ST0095,7.06,69,66,66,Intermediate,79,0,2,89,0,Cloud,TCS,Data Analyst,1
+ST0096,8.21,59,90,55,Intermediate,87,4,1,79,1,Cyber,Amazon,Tester,1
+ST0097,5.74,94,65,48,Intermediate,75,5,0,91,3,Cyber,Wipro,Developer,1
+ST0098,5.87,57,93,81,Intermediate,56,2,2,92,0,Data,Wipro,Cloud Engineer,1
+ST0099,8.54,95,43,47,Intermediate,97,4,2,87,4,AI,TCS,AI Engineer,1
+ST0100,6.13,87,71,48,Intermediate,64,5,2,59,1,Data,Wipro,Cloud Engineer,1
+ST0101,8.24,52,47,44,Beginner,50,1,2,73,0,AI,TCS,Data Analyst,1
+ST0102,5.96,41,93,72,Intermediate,78,3,0,59,0,Cloud,Wipro,Data Analyst,1
+ST0103,9.11,93,94,74,Advanced,66,4,2,94,3,Cyber,Google,Cloud Engineer,1
+ST0104,6.14,41,51,49,Beginner,97,5,0,72,1,Cyber,Wipro,Cloud Engineer,1
+ST0105,7.61,58,82,46,Intermediate,87,3,1,57,5,Cloud,Wipro,Developer,1
+ST0106,7.54,92,67,49,Intermediate,51,2,1,76,0,Cloud,TCS,AI Engineer,1
+ST0107,6.83,81,81,97,Advanced,92,4,1,98,0,Data,Wipro,Cloud Engineer,1
+ST0108,9.38,69,57,40,Beginner,60,2,2,53,4,Data,Wipro,Cloud Engineer,1
+ST0109,7.76,51,81,49,Intermediate,72,5,2,61,4,Cloud,Wipro,Tester,1
+ST0110,8.95,82,59,99,Advanced,75,0,2,64,3,Cloud,Google,Data Analyst,1
+ST0111,8.03,99,72,89,Advanced,92,4,1,84,1,Data,Infosys,AI Engineer,1
+ST0112,7.03,79,93,65,Intermediate,54,0,0,50,5,Web,Wipro,Developer,1
+ST0113,7.7,83,70,60,Intermediate,98,1,2,46,1,Web,Wipro,Cloud Engineer,1
+ST0114,9.56,43,79,56,Beginner,57,0,2,68,0,Data,TCS,Developer,1
+ST0115,9.56,60,46,84,Intermediate,78,3,0,76,5,Cyber,Infosys,Data Analyst,1
+ST0116,6.61,68,83,58,Intermediate,64,1,2,67,1,Cyber,Wipro,Developer,1
+ST0117,8.06,80,82,46,Intermediate,63,0,0,63,0,Cloud,Wipro,AI Engineer,1
+ST0118,9.3,61,51,83,Intermediate,96,5,2,71,4,Web,Infosys,AI Engineer,1
+ST0119,9.14,72,62,62,Intermediate,89,4,0,68,0,Cloud,TCS,Developer,1
+ST0120,8.0,48,90,73,Intermediate,69,0,0,54,3,AI,Wipro,AI Engineer,1
+ST0121,6.96,54,92,100,Advanced,68,2,1,62,5,AI,Wipro,Tester,1
+ST0122,5.83,76,55,94,Intermediate,83,4,2,65,2,Cyber,Wipro,AI Engineer,1
+ST0123,8.57,47,77,70,Intermediate,66,5,0,61,0,Cloud,Amazon,Data Analyst,1
+ST0124,6.97,88,43,48,Beginner,63,4,2,99,2,AI,Wipro,Cloud Engineer,1
+ST0125,5.82,100,76,97,Advanced,89,5,0,44,2,Cloud,Wipro,AI Engineer,1
+ST0126,9.59,96,75,70,Advanced,58,2,2,46,0,AI,Google,AI Engineer,1
+ST0127,6.49,62,67,70,Intermediate,69,1,0,41,0,Web,Wipro,AI Engineer,1
+ST0128,9.29,83,83,87,Advanced,51,4,1,64,0,Cloud,Google,Cloud Engineer,1
+ST0129,8.59,75,48,47,Beginner,78,0,2,62,2,Web,Wipro,Cloud Engineer,1
+ST0130,9.54,55,54,45,Beginner,87,0,0,87,3,Cyber,TCS,Developer,1
+ST0131,9.86,40,95,86,Intermediate,65,0,0,48,0,Cloud,Wipro,Tester,1
+ST0132,5.69,62,78,81,Intermediate,65,2,0,65,4,Cloud,Wipro,Developer,1
+ST0133,5.84,100,74,53,Intermediate,81,5,2,97,2,Web,Wipro,Tester,1
+ST0134,9.64,89,75,58,Intermediate,91,1,2,60,2,Cyber,Wipro,Developer,1
+ST0135,5.74,97,66,85,Advanced,89,3,1,53,0,Web,Wipro,Data Analyst,1
+ST0136,6.84,75,53,47,Beginner,73,5,0,55,0,Cloud,Wipro,Developer,1
+ST0137,5.59,93,42,57,Intermediate,67,4,1,92,2,AI,Wipro,Tester,1
+ST0138,9.26,64,71,41,Beginner,74,3,1,54,0,Web,Wipro,Data Analyst,1
+ST0139,8.4,74,43,82,Intermediate,69,0,2,99,2,AI,TCS,Tester,1
+ST0140,9.56,98,56,91,Advanced,98,4,0,61,0,Cyber,Google,Cloud Engineer,1
+ST0141,8.94,99,87,88,Advanced,53,0,2,100,3,Data,Google,Cloud Engineer,1
+ST0142,7.36,86,76,89,Advanced,83,2,0,69,3,Web,TCS,Developer,1
+ST0143,6.74,83,100,57,Advanced,55,1,2,61,2,Cyber,Wipro,Developer,1
+ST0144,8.21,63,57,82,Intermediate,66,5,2,47,0,Data,Wipro,Tester,1
+ST0145,9.18,94,51,68,Intermediate,79,0,1,69,0,AI,TCS,Cloud Engineer,1
+ST0146,8.31,75,53,66,Intermediate,53,4,0,97,2,Cyber,TCS,Tester,1
+ST0147,9.69,68,51,56,Beginner,99,2,1,48,3,Web,Wipro,Data Analyst,1
+ST0148,9.33,81,43,54,Beginner,57,5,0,83,1,Cyber,TCS,AI Engineer,1
+ST0149,6.9,75,85,54,Intermediate,53,5,1,41,2,Data,Wipro,Developer,1
+ST0150,8.14,62,46,44,Beginner,82,3,0,44,4,Web,Wipro,Tester,1
+ST0151,8.01,93,92,83,Advanced,76,0,2,96,3,Data,Infosys,Developer,1
+ST0152,6.94,90,63,61,Intermediate,76,5,1,100,3,Data,Wipro,Developer,1
+ST0153,6.21,42,58,99,Intermediate,59,4,0,78,0,Web,Wipro,AI Engineer,1
+ST0154,8.65,87,72,90,Advanced,87,5,1,64,1,Cyber,Google,Data Analyst,1
+ST0155,7.18,81,45,44,Beginner,64,4,2,80,4,Cyber,TCS,AI Engineer,1
+ST0156,8.73,94,96,73,Advanced,53,4,1,73,5,Cyber,Google,Tester,1
+ST0157,6.68,93,76,58,Intermediate,65,2,0,54,2,Cloud,Wipro,Developer,1
+ST0158,8.55,68,86,96,Advanced,76,2,0,75,2,Cyber,Infosys,Tester,1
+ST0159,8.37,78,54,68,Intermediate,100,3,0,92,4,Web,TCS,Data Analyst,1
+ST0160,8.92,66,83,77,Intermediate,92,1,2,90,2,Data,Infosys,Tester,1
+ST0161,6.02,66,66,72,Intermediate,59,4,1,96,5,Web,Wipro,Cloud Engineer,1
+ST0162,5.57,47,66,56,Beginner,98,4,2,87,3,AI,Wipro,Developer,1
+ST0163,9.17,41,84,50,Beginner,54,1,2,98,4,Cloud,TCS,Tester,1
+ST0164,6.06,84,75,55,Intermediate,95,2,0,97,2,Data,Wipro,AI Engineer,1
+ST0165,8.21,86,42,44,Beginner,97,2,1,80,3,Cloud,TCS,Tester,1
+ST0166,8.83,84,48,86,Intermediate,61,5,2,45,4,Web,Wipro,AI Engineer,1
+ST0167,8.11,83,81,69,Intermediate,74,2,1,72,1,Cyber,TCS,Developer,1
+ST0168,6.52,71,61,43,Beginner,86,4,2,72,4,Cloud,Wipro,Tester,1
+ST0169,7.19,88,51,49,Intermediate,52,5,2,67,1,Cyber,TCS,AI Engineer,1
+ST0170,9.37,60,46,62,Beginner,68,1,0,57,2,Cloud,Wipro,Data Analyst,1
+ST0171,9.4,58,100,98,Advanced,66,4,0,82,1,Data,Amazon,Developer,1
+ST0172,6.41,93,72,88,Advanced,60,0,2,97,0,Cyber,Wipro,Data Analyst,1
+ST0173,5.53,93,92,41,Intermediate,73,1,1,67,4,Cloud,Wipro,Data Analyst,1
+ST0174,9.16,58,98,47,Intermediate,95,5,0,96,3,Cloud,Amazon,Tester,1
+ST0175,5.88,48,57,86,Intermediate,92,0,1,87,0,Web,Wipro,Tester,1
+ST0176,6.19,61,57,69,Intermediate,90,5,2,89,5,AI,Wipro,Developer,1
+ST0177,7.41,99,85,90,Advanced,83,2,0,82,4,AI,TCS,Data Analyst,1
+ST0178,6.1,64,95,100,Advanced,64,5,0,70,2,Web,Wipro,Data Analyst,1
+ST0179,8.73,58,48,52,Beginner,90,0,2,87,5,Web,TCS,Cloud Engineer,1
+ST0180,5.8,75,79,53,Intermediate,95,1,0,84,3,Data,Wipro,Cloud Engineer,1
+ST0181,8.28,55,80,62,Intermediate,80,4,2,96,1,Data,Amazon,Tester,1
+ST0182,8.44,71,90,80,Advanced,75,4,1,70,4,Data,Amazon,Data Analyst,1
+ST0183,5.99,96,97,88,Advanced,98,2,1,60,3,Web,Wipro,Developer,1
+ST0184,6.28,60,82,47,Intermediate,72,5,1,48,5,Cloud,Wipro,AI Engineer,1
+ST0185,7.31,55,41,58,Beginner,67,4,0,43,3,Cyber,Wipro,Tester,1
+ST0186,8.47,66,65,91,Intermediate,78,3,1,98,2,AI,Infosys,Cloud Engineer,1
+ST0187,8.7,61,80,92,Intermediate,52,2,1,54,3,Cyber,Wipro,AI Engineer,1
+ST0188,6.41,80,47,100,Intermediate,89,4,1,78,1,Cyber,Wipro,Developer,1
+ST0189,9.03,45,89,85,Intermediate,71,2,2,81,0,AI,TCS,Data Analyst,1
+ST0190,7.09,52,50,93,Intermediate,84,3,2,58,1,Web,Wipro,Tester,1
+ST0191,7.32,75,86,55,Intermediate,50,0,0,46,4,Cyber,Wipro,Cloud Engineer,1
+ST0192,5.69,58,59,41,Beginner,64,5,2,42,1,Data,Wipro,Cloud Engineer,1
+ST0193,8.38,48,92,87,Intermediate,67,0,0,72,0,Cloud,TCS,Developer,1
+ST0194,8.77,74,78,98,Advanced,59,0,2,90,4,Cloud,TCS,AI Engineer,1
+ST0195,9.28,90,60,67,Intermediate,82,5,0,57,2,Cloud,Wipro,Developer,1
+ST0196,6.66,81,76,70,Intermediate,74,2,1,54,0,Cloud,Wipro,Tester,1
+ST0197,7.63,98,84,74,Advanced,82,1,1,71,0,Cloud,TCS,AI Engineer,1
+ST0198,8.64,68,54,76,Intermediate,51,3,0,63,3,Cloud,Wipro,Developer,1
+ST0199,8.33,61,49,91,Intermediate,90,0,0,50,4,Web,Infosys,AI Engineer,1
+ST0200,6.6,49,65,79,Intermediate,80,4,2,88,4,Web,Wipro,Cloud Engineer,1
+ST0201,6.61,59,87,61,Intermediate,59,0,1,76,5,Cyber,Wipro,Developer,1
+ST0202,6.68,53,88,75,Intermediate,100,3,2,60,3,Web,Wipro,Cloud Engineer,1
+ST0203,8.62,72,75,94,Advanced,97,5,0,67,0,AI,Amazon,Data Analyst,1
+ST0204,8.83,50,73,87,Intermediate,57,1,0,95,3,AI,TCS,Cloud Engineer,1
+ST0205,7.68,80,91,73,Advanced,81,1,2,66,4,Cloud,TCS,Tester,1
+ST0206,6.02,58,86,99,Advanced,93,2,2,79,2,Data,Wipro,Data Analyst,1
+ST0207,6.12,73,83,53,Intermediate,89,5,1,78,4,Data,Wipro,Cloud Engineer,1
+ST0208,6.43,61,99,87,Advanced,96,1,0,85,4,Cloud,Wipro,Tester,1
+ST0209,7.33,49,70,44,Beginner,50,2,2,52,1,AI,Wipro,Cloud Engineer,1
+ST0210,6.96,43,79,69,Intermediate,88,1,0,80,2,Cyber,Wipro,Tester,1
+ST0211,8.27,99,52,57,Intermediate,68,3,2,59,5,Data,Wipro,Cloud Engineer,1
+ST0212,9.61,75,74,81,Intermediate,92,1,0,49,4,AI,Infosys,Tester,1
+ST0213,6.28,76,46,48,Beginner,83,4,2,61,3,Cyber,Wipro,AI Engineer,1
+ST0214,6.72,91,87,95,Advanced,89,5,1,50,1,AI,Wipro,Data Analyst,1
+ST0215,5.9,91,79,49,Intermediate,59,1,1,60,0,AI,Wipro,Data Analyst,1
+ST0216,7.75,68,67,82,Intermediate,80,2,1,88,4,AI,Infosys,AI Engineer,1
+ST0217,7.23,89,64,85,Intermediate,80,2,1,60,4,Cyber,Wipro,AI Engineer,1
+ST0218,9.21,50,100,80,Intermediate,67,5,0,75,3,Cloud,Amazon,Tester,1
+ST0219,8.52,75,97,67,Intermediate,91,2,0,95,0,Data,TCS,Tester,1
+ST0220,8.71,53,79,75,Intermediate,62,3,1,99,1,AI,TCS,Cloud Engineer,1
+ST0221,7.09,52,40,77,Beginner,69,2,0,98,2,Data,TCS,Developer,1
+ST0222,8.17,42,81,57,Intermediate,91,3,1,84,0,Data,TCS,Developer,1
+ST0223,9.77,92,41,95,Intermediate,95,3,2,69,5,Cloud,Infosys,Cloud Engineer,1
+ST0224,8.8,81,88,74,Advanced,56,0,1,79,0,Web,Google,Data Analyst,1
+ST0225,5.86,93,94,47,Intermediate,53,3,2,43,5,Data,Wipro,AI Engineer,1
+ST0226,6.72,94,52,81,Intermediate,89,5,0,93,2,Data,Wipro,AI Engineer,1
+ST0227,8.68,63,73,40,Beginner,92,3,1,82,5,AI,TCS,Data Analyst,1
+ST0228,9.13,72,49,86,Intermediate,67,0,0,42,3,Data,Wipro,Data Analyst,1
+ST0229,8.53,66,51,80,Intermediate,97,0,1,75,2,Data,Infosys,Tester,1
+ST0230,7.55,93,84,45,Intermediate,86,3,0,98,0,AI,TCS,Developer,1
+ST0231,6.32,77,80,41,Intermediate,99,1,0,80,1,Data,Wipro,Developer,1
+ST0232,9.36,100,55,59,Intermediate,93,5,0,88,5,Web,TCS,Developer,1
+ST0233,7.17,58,51,57,Beginner,58,4,1,54,3,Web,Wipro,Data Analyst,1
+ST0234,6.28,58,56,84,Intermediate,78,2,0,62,3,Cyber,Wipro,Tester,1
+ST0235,8.9,73,68,93,Intermediate,90,5,0,100,0,Cyber,Infosys,Data Analyst,1
+ST0236,7.87,53,84,67,Intermediate,72,5,2,53,2,Data,Wipro,AI Engineer,1
+ST0237,9.15,90,57,45,Intermediate,82,1,1,69,1,Data,TCS,Developer,1
+ST0238,7.77,80,51,70,Intermediate,58,3,2,63,2,Cyber,Wipro,AI Engineer,1
+ST0239,9.47,60,84,46,Intermediate,90,2,0,66,1,Cloud,TCS,Tester,1
+ST0240,8.35,46,51,98,Intermediate,72,2,0,74,3,Web,TCS,Cloud Engineer,1
+ST0241,9.06,69,77,76,Intermediate,94,3,2,70,3,Web,Infosys,Tester,1
+ST0242,8.14,70,83,65,Intermediate,69,0,0,46,4,Cloud,Wipro,Tester,1
+ST0243,9.7,65,77,41,Intermediate,60,4,0,96,2,Cyber,Amazon,Data Analyst,1
+ST0244,9.69,76,88,48,Intermediate,58,5,1,45,0,Data,Amazon,Tester,1
+ST0245,7.52,50,69,40,Beginner,92,1,0,59,1,Data,Wipro,Data Analyst,1
+ST0246,6.54,53,67,45,Beginner,96,1,0,75,5,Data,Wipro,Cloud Engineer,1
+ST0247,6.2,46,70,75,Intermediate,93,3,2,98,1,Cloud,Wipro,Cloud Engineer,1
+ST0248,8.61,88,98,46,Intermediate,74,1,1,65,1,Data,TCS,Cloud Engineer,1
+ST0249,8.13,74,44,62,Intermediate,81,5,2,41,4,Web,Wipro,Data Analyst,1
+ST0250,8.88,63,63,61,Intermediate,82,0,2,88,4,Cloud,TCS,Data Analyst,1
+ST0251,6.11,52,42,53,Beginner,69,3,0,64,2,Web,Wipro,Data Analyst,1
+ST0252,6.75,64,83,92,Intermediate,80,0,1,51,3,Web,Wipro,AI Engineer,1
+ST0253,9.17,69,91,45,Intermediate,72,5,2,81,0,Cloud,Amazon,Data Analyst,1
+ST0254,6.9,76,72,64,Intermediate,93,3,0,81,3,Cloud,Wipro,Developer,1
+ST0255,6.83,56,87,80,Intermediate,57,4,1,63,4,Cloud,Wipro,AI Engineer,1
+ST0256,9.78,47,90,51,Intermediate,77,4,1,45,5,Web,Amazon,Tester,1
+ST0257,9.67,85,77,56,Intermediate,62,4,2,95,5,Cloud,Amazon,Developer,1
+ST0258,7.54,42,47,95,Intermediate,81,3,1,96,0,Cyber,Infosys,Tester,1
+ST0259,7.37,83,58,89,Intermediate,51,4,1,58,1,Data,Wipro,Developer,1
+ST0260,7.47,59,80,42,Intermediate,88,0,1,42,5,Cyber,Wipro,Data Analyst,1
+ST0261,6.27,74,46,48,Beginner,96,1,2,67,3,Data,Wipro,Cloud Engineer,1
+ST0262,8.53,55,98,92,Advanced,96,4,2,42,3,AI,Amazon,Tester,1
+ST0263,5.67,78,86,80,Advanced,56,3,2,45,5,Data,Wipro,Cloud Engineer,1
+ST0264,7.26,51,100,87,Intermediate,66,5,2,96,5,AI,TCS,Developer,1
+ST0265,8.99,76,56,59,Intermediate,89,4,2,84,1,AI,TCS,AI Engineer,1
+ST0266,7.58,88,99,67,Advanced,67,5,2,57,1,Cyber,Wipro,AI Engineer,1
+ST0267,7.25,51,83,58,Intermediate,67,0,1,41,1,Cloud,Wipro,Tester,1
+ST0268,6.68,78,90,80,Advanced,70,0,0,41,1,Data,Wipro,Developer,1
+ST0269,8.19,86,85,78,Advanced,79,4,1,78,5,Data,Amazon,Cloud Engineer,1
+ST0270,7.59,75,40,61,Beginner,71,2,1,49,3,Cloud,Wipro,Data Analyst,1
+ST0271,7.84,50,83,64,Intermediate,66,3,0,94,5,Cyber,TCS,Cloud Engineer,1
+ST0272,7.97,62,45,53,Beginner,97,4,1,58,2,Data,Wipro,Cloud Engineer,1
+ST0273,5.63,79,77,50,Intermediate,89,2,2,66,3,AI,Wipro,AI Engineer,1
+ST0274,8.77,55,64,98,Intermediate,84,1,1,100,4,AI,Infosys,Cloud Engineer,1
+ST0275,6.46,47,76,58,Intermediate,61,1,2,75,3,Cloud,Wipro,Data Analyst,1
+ST0276,7.34,78,57,60,Intermediate,99,2,2,82,0,Data,TCS,AI Engineer,1
+ST0277,7.84,54,94,65,Intermediate,81,3,1,50,3,Web,Wipro,Tester,1
+ST0278,5.51,93,61,88,Advanced,79,5,0,98,5,AI,Wipro,AI Engineer,1
+ST0279,8.37,66,66,52,Intermediate,90,0,2,48,1,Cyber,Wipro,AI Engineer,1
+ST0280,9.9,78,76,86,Advanced,76,0,1,55,4,Web,Infosys,Cloud Engineer,1
+ST0281,8.51,100,63,41,Intermediate,97,4,2,75,3,Cyber,TCS,Data Analyst,1
+ST0282,7.51,86,95,55,Intermediate,61,3,2,60,1,Web,Wipro,Developer,1
+ST0283,9.44,53,76,69,Intermediate,79,1,2,68,4,Web,TCS,Cloud Engineer,1
+ST0284,7.7,47,91,78,Intermediate,71,1,0,86,3,AI,TCS,Developer,1
+ST0285,8.5,66,95,73,Intermediate,80,3,0,56,3,Cyber,Wipro,AI Engineer,1
+ST0286,8.35,74,85,41,Intermediate,78,3,2,58,0,Cloud,Wipro,Tester,1
+ST0287,7.26,99,72,80,Advanced,91,3,1,46,0,Web,Wipro,AI Engineer,1
+ST0288,8.82,47,86,50,Intermediate,73,3,2,49,2,Web,Wipro,Data Analyst,1
+ST0289,6.66,61,81,84,Intermediate,54,3,2,88,3,Web,Wipro,Tester,1
+ST0290,6.8,68,61,90,Intermediate,78,5,1,57,4,Cyber,Wipro,Data Analyst,1
+ST0291,6.15,58,41,54,Beginner,73,4,1,58,5,Data,Wipro,AI Engineer,1
+ST0292,8.29,70,85,68,Intermediate,93,2,0,91,5,Web,TCS,AI Engineer,1
+ST0293,6.79,64,56,80,Intermediate,64,0,0,59,4,Web,Wipro,Developer,1
+ST0294,6.64,86,72,87,Advanced,83,3,1,97,4,Web,Wipro,Data Analyst,1
+ST0295,8.08,72,60,73,Intermediate,73,3,1,50,5,Cyber,Wipro,Data Analyst,1
+ST0296,7.63,64,40,82,Intermediate,54,2,0,53,2,Web,Wipro,Tester,1
+ST0297,8.18,86,90,47,Intermediate,91,1,1,69,3,Cyber,TCS,AI Engineer,1
+ST0298,9.45,87,52,63,Intermediate,92,0,1,46,5,Data,Wipro,Developer,1
+ST0299,6.69,74,94,87,Advanced,84,0,0,76,3,Cyber,Wipro,Data Analyst,1
+ST0300,6.63,87,51,84,Intermediate,91,1,0,85,5,Cloud,Wipro,Developer,1
+ST0301,9.81,57,75,57,Intermediate,55,5,0,93,5,AI,Amazon,AI Engineer,1
+ST0302,6.83,53,54,55,Beginner,87,4,1,46,3,Cyber,Wipro,Tester,1
+ST0303,8.98,44,52,70,Beginner,57,3,0,52,3,AI,Wipro,AI Engineer,1
+ST0304,6.45,71,59,76,Intermediate,50,4,1,86,0,Cloud,Wipro,AI Engineer,1
+ST0305,9.05,79,88,69,Intermediate,50,2,1,57,4,Cloud,Wipro,Tester,1
+ST0306,7.73,72,58,100,Intermediate,91,2,1,55,4,Data,Infosys,AI Engineer,1
+ST0307,7.71,80,68,47,Intermediate,98,1,1,60,0,Cyber,Wipro,Cloud Engineer,1
+ST0308,6.22,44,88,67,Intermediate,93,2,0,61,3,Cyber,Wipro,Data Analyst,1
+ST0309,8.93,88,54,53,Intermediate,69,4,1,89,2,Cyber,TCS,Developer,1
+ST0310,8.51,99,79,53,Intermediate,86,5,0,50,2,Web,Amazon,Data Analyst,1
+ST0311,9.25,79,82,50,Intermediate,70,4,1,78,5,Cloud,Amazon,Data Analyst,1
+ST0312,9.6,70,99,94,Advanced,69,2,0,61,2,Data,Wipro,Cloud Engineer,1
+ST0313,6.86,76,65,88,Intermediate,76,0,1,66,0,Data,Wipro,Cloud Engineer,1
+ST0314,8.88,41,92,85,Intermediate,62,1,2,56,5,Data,Wipro,Developer,1
+ST0315,6.92,90,64,60,Intermediate,85,4,2,91,1,Web,Wipro,AI Engineer,1
+ST0316,7.44,57,46,44,Beginner,65,1,1,70,5,Cyber,TCS,Developer,1
+ST0317,8.94,64,84,98,Advanced,95,3,0,78,2,Cyber,Infosys,Developer,1
+ST0318,5.95,80,61,57,Intermediate,84,2,1,47,2,Cloud,Wipro,Developer,1
+ST0319,6.93,89,86,66,Advanced,59,1,2,76,2,Web,Wipro,Developer,1
+ST0320,7.43,60,76,74,Intermediate,98,5,1,73,4,Data,TCS,Data Analyst,1
+ST0321,8.9,44,95,90,Intermediate,94,5,2,94,2,Data,Amazon,Data Analyst,1
+ST0322,6.31,69,54,69,Intermediate,73,2,0,85,5,Data,Wipro,AI Engineer,1
+ST0323,8.79,41,48,47,Beginner,91,3,1,91,3,Cloud,TCS,AI Engineer,1
+ST0324,5.77,72,63,41,Beginner,86,3,0,95,4,Data,Wipro,Cloud Engineer,1
+ST0325,6.74,61,80,44,Intermediate,97,0,2,75,0,AI,Wipro,Data Analyst,1
+ST0326,9.01,94,94,45,Intermediate,86,3,2,52,5,AI,Wipro,Tester,1
+ST0327,7.55,96,96,87,Advanced,59,5,1,51,0,Cyber,Wipro,Cloud Engineer,1
+ST0328,7.82,84,87,92,Advanced,77,0,1,58,4,AI,Infosys,Cloud Engineer,1
+ST0329,5.58,54,60,67,Intermediate,59,2,0,83,4,Data,Wipro,Cloud Engineer,1
+ST0330,8.38,52,89,92,Intermediate,86,2,2,49,4,Web,Infosys,Data Analyst,1
+ST0331,6.86,46,41,74,Beginner,88,0,0,62,4,AI,Wipro,Tester,1
+ST0332,9.59,82,53,52,Intermediate,69,1,1,54,2,Web,Wipro,Developer,1
+ST0333,6.1,97,100,68,Advanced,57,3,0,95,3,Web,Wipro,Developer,1
+ST0334,7.47,65,52,53,Beginner,99,3,2,45,0,Web,Wipro,AI Engineer,1
+ST0335,8.69,47,50,88,Intermediate,63,0,1,78,5,Data,TCS,Cloud Engineer,1
+ST0336,6.34,45,91,72,Intermediate,73,3,1,47,4,Cloud,Wipro,Developer,1
+ST0337,7.17,66,65,94,Intermediate,56,2,1,93,2,AI,TCS,Tester,1
+ST0338,6.51,84,45,81,Intermediate,91,3,1,100,0,Data,Wipro,Developer,1
+ST0339,6.12,55,51,76,Intermediate,50,1,2,48,1,Cloud,Wipro,Developer,1
+ST0340,8.12,53,95,87,Intermediate,92,2,1,66,4,Web,Infosys,Data Analyst,1
+ST0341,6.27,73,49,87,Intermediate,92,1,1,90,0,Web,Wipro,Cloud Engineer,1
+ST0342,6.4,65,80,63,Intermediate,66,4,1,90,0,AI,Wipro,Developer,1
+ST0343,9.41,42,87,95,Intermediate,59,3,0,64,4,Cyber,Wipro,Data Analyst,1
+ST0344,6.2,40,62,97,Intermediate,64,0,1,47,0,Cloud,Wipro,Cloud Engineer,1
+ST0345,9.27,74,68,48,Intermediate,88,5,0,70,2,Cloud,TCS,Data Analyst,1
+ST0346,6.92,74,63,79,Intermediate,92,5,0,71,3,Cyber,Wipro,Data Analyst,1
+ST0347,6.46,48,91,100,Intermediate,59,1,2,87,0,AI,Wipro,Tester,1
+ST0348,9.4,46,55,54,Beginner,66,1,2,59,5,Data,Wipro,AI Engineer,1
+ST0349,7.79,76,96,57,Intermediate,98,1,1,63,3,Web,Wipro,Developer,1
+ST0350,8.79,91,64,80,Intermediate,53,1,0,49,0,AI,Wipro,Data Analyst,1
+ST0351,7.25,40,76,70,Intermediate,80,2,0,95,5,Cyber,TCS,Cloud Engineer,1
+ST0352,9.87,69,79,56,Intermediate,84,3,0,57,5,Cyber,Wipro,Tester,1
+ST0353,9.89,51,56,61,Beginner,81,4,1,46,5,Data,Wipro,Tester,1
+ST0354,5.78,63,67,81,Intermediate,51,4,0,54,0,Cloud,Wipro,Developer,1
+ST0355,7.92,58,48,95,Intermediate,72,2,1,75,3,AI,TCS,Data Analyst,1
+ST0356,7.25,100,96,72,Advanced,62,1,2,89,1,AI,TCS,Tester,1
+ST0357,7.81,89,49,76,Intermediate,83,4,0,63,4,Cyber,Infosys,AI Engineer,1
+ST0358,6.23,50,46,83,Beginner,60,5,2,54,4,Web,Wipro,AI Engineer,1
+ST0359,7.37,52,57,43,Beginner,75,2,1,66,4,Cloud,TCS,Tester,1
+ST0360,6.1,100,59,40,Intermediate,54,2,2,82,4,Data,Wipro,AI Engineer,1
+ST0361,8.11,44,43,88,Beginner,76,1,0,92,3,Web,Infosys,Cloud Engineer,1
+ST0362,8.96,81,66,65,Intermediate,87,1,0,44,2,Web,Wipro,Data Analyst,1
+ST0363,9.43,47,86,87,Intermediate,87,5,0,68,1,Web,Amazon,Tester,1
+ST0364,5.55,47,73,59,Beginner,83,0,2,70,4,Web,Wipro,Tester,1
+ST0365,9.12,74,87,79,Advanced,79,1,0,61,5,Data,Infosys,Cloud Engineer,1
+ST0366,9.19,56,47,80,Intermediate,79,3,2,96,1,Cloud,Infosys,Data Analyst,1
+ST0367,7.8,45,86,78,Intermediate,88,2,0,71,5,Cloud,Infosys,Developer,1
+ST0368,8.31,95,89,57,Advanced,96,5,1,80,2,Cyber,Amazon,Cloud Engineer,1
+ST0369,8.43,56,62,45,Beginner,50,0,2,55,3,Cyber,Wipro,Data Analyst,1
+ST0370,8.1,82,57,46,Intermediate,99,5,1,78,4,Cyber,TCS,AI Engineer,1
+ST0371,7.78,99,82,64,Advanced,52,4,0,93,4,AI,TCS,Developer,1
+ST0372,6.02,88,55,63,Intermediate,87,5,2,66,4,Cloud,Wipro,Tester,1
+ST0373,8.35,68,94,69,Intermediate,86,4,0,92,3,Cloud,Amazon,Data Analyst,1
+ST0374,7.99,41,80,100,Intermediate,71,0,1,91,3,AI,TCS,Tester,1
+ST0375,7.08,83,62,62,Intermediate,65,2,1,60,0,Cloud,Wipro,Data Analyst,1
+ST0376,6.42,89,95,75,Advanced,91,2,2,88,3,Data,Wipro,Cloud Engineer,1
+ST0377,9.27,61,62,79,Intermediate,84,5,0,93,2,Data,Infosys,Developer,1
+ST0378,8.31,60,79,71,Intermediate,90,1,1,56,1,Cloud,Wipro,Tester,1
+ST0379,9.05,97,63,88,Advanced,60,1,1,47,0,Web,Google,Tester,1
+ST0380,9.5,84,81,75,Advanced,68,4,2,65,1,Cyber,Google,Data Analyst,1
+ST0381,5.91,85,78,98,Advanced,92,3,1,85,1,Data,Wipro,Tester,1
+ST0382,7.25,98,64,46,Intermediate,97,2,2,45,4,Data,Wipro,Cloud Engineer,1
+ST0383,9.13,55,75,49,Beginner,92,2,0,54,3,Web,Wipro,Data Analyst,1
+ST0384,7.44,91,53,49,Intermediate,50,2,0,94,0,Cyber,TCS,Cloud Engineer,1
+ST0385,7.32,75,76,52,Intermediate,76,1,2,65,4,Cyber,TCS,Tester,1
+ST0386,8.61,63,91,91,Advanced,66,3,1,97,2,Web,TCS,AI Engineer,1
+ST0387,7.07,84,48,60,Intermediate,94,1,2,48,4,AI,Wipro,Cloud Engineer,1
+ST0388,7.86,46,91,92,Intermediate,88,1,2,85,2,Cyber,Infosys,Cloud Engineer,1
+ST0389,6.68,93,43,69,Intermediate,89,3,1,67,4,AI,Wipro,Developer,1
+ST0390,7.96,75,81,43,Intermediate,72,3,2,44,1,Data,Wipro,Tester,1
+ST0391,8.01,100,97,86,Advanced,51,5,2,67,3,Web,Amazon,Data Analyst,1
+ST0392,8.41,59,74,84,Intermediate,93,2,1,76,1,Cyber,Infosys,Data Analyst,1
+ST0393,8.87,83,77,60,Intermediate,50,4,0,88,5,Data,Amazon,Developer,1
+ST0394,8.91,44,79,44,Beginner,83,3,2,86,1,Web,TCS,AI Engineer,1
+ST0395,8.9,51,93,51,Intermediate,51,5,1,47,5,Data,Amazon,Developer,1
+ST0396,9.66,76,84,100,Advanced,93,3,1,84,3,Cloud,Infosys,Tester,1
+ST0397,6.31,59,62,51,Beginner,95,3,1,45,3,Web,Wipro,Cloud Engineer,1
+ST0398,6.38,62,81,80,Intermediate,55,2,1,73,0,Data,Wipro,AI Engineer,1
+ST0399,5.77,75,43,83,Intermediate,73,0,0,73,0,AI,Wipro,Tester,1
+ST0400,7.19,41,91,97,Intermediate,86,4,1,51,0,Web,Wipro,Cloud Engineer,1
+ST0401,6.3,53,62,46,Beginner,93,1,2,76,2,Web,Wipro,Data Analyst,1
+ST0402,7.73,92,92,68,Advanced,51,4,0,96,4,AI,TCS,Tester,1
+ST0403,5.97,83,51,77,Intermediate,83,1,0,52,3,Cyber,Wipro,AI Engineer,1
+ST0404,9.55,100,69,99,Advanced,92,4,1,100,3,AI,Google,Developer,1
+ST0405,6.99,63,49,55,Beginner,81,1,1,62,0,AI,Wipro,AI Engineer,1
+ST0406,5.93,73,45,82,Intermediate,91,2,2,76,4,Cyber,Wipro,Cloud Engineer,1
+ST0407,8.83,81,52,58,Intermediate,70,1,1,58,1,Cloud,Wipro,Cloud Engineer,1
+ST0408,7.16,71,41,71,Intermediate,56,2,2,79,3,Cloud,TCS,Cloud Engineer,1
+ST0409,9.87,89,58,89,Intermediate,93,5,0,93,4,AI,Infosys,Developer,1
+ST0410,6.85,77,87,97,Advanced,86,4,0,60,5,AI,Wipro,Developer,1
+ST0411,5.71,59,64,52,Beginner,72,4,0,95,5,Cloud,Wipro,AI Engineer,1
+ST0412,9.24,72,63,83,Intermediate,94,0,0,69,0,Web,Infosys,Tester,1
+ST0413,5.82,53,71,53,Beginner,86,5,2,42,0,Cloud,Wipro,Developer,1
+ST0414,9.57,40,97,55,Intermediate,92,2,0,92,3,Web,TCS,Cloud Engineer,1
+ST0415,5.7,49,78,55,Intermediate,89,5,1,83,3,Cyber,Wipro,Data Analyst,1
+ST0416,9.64,81,87,98,Advanced,67,3,2,66,0,Cloud,Google,Tester,1
+ST0417,9.21,52,92,89,Intermediate,81,2,2,80,0,Cloud,Infosys,Cloud Engineer,1
+ST0418,6.07,84,54,44,Intermediate,90,0,0,97,1,Cloud,Wipro,Data Analyst,1
+ST0419,7.86,50,100,87,Intermediate,66,5,2,65,5,Data,TCS,Tester,1
+ST0420,6.75,76,56,46,Beginner,98,0,1,100,1,AI,Wipro,Cloud Engineer,1
+ST0421,6.38,73,42,70,Intermediate,80,0,0,42,1,Cloud,Wipro,Developer,1
+ST0422,8.86,91,44,55,Intermediate,77,4,1,87,3,Web,TCS,AI Engineer,1
+ST0423,8.88,82,99,72,Advanced,99,1,0,60,5,AI,Google,Developer,1
+ST0424,9.67,61,95,100,Advanced,66,1,1,52,3,AI,Wipro,Cloud Engineer,1
+ST0425,6.17,58,72,44,Beginner,64,1,2,61,1,Cloud,Wipro,Cloud Engineer,1
+ST0426,5.81,55,78,73,Intermediate,68,4,0,75,1,Data,Wipro,Developer,1
+ST0427,8.51,66,73,74,Intermediate,51,4,2,86,1,Data,TCS,Developer,1
+ST0428,6.13,46,83,54,Intermediate,50,3,0,43,4,Cloud,Wipro,Developer,1
+ST0429,9.27,88,80,42,Intermediate,86,4,0,81,0,Cloud,Amazon,Cloud Engineer,1
+ST0430,6.74,79,64,68,Intermediate,97,1,2,79,3,Data,Wipro,Cloud Engineer,1
+ST0431,7.61,97,49,69,Intermediate,84,2,0,58,1,Web,Wipro,Tester,1
+ST0432,9.38,63,87,41,Intermediate,77,2,0,69,0,Cloud,TCS,Data Analyst,1
+ST0433,9.84,48,93,80,Intermediate,72,1,1,96,3,Cloud,TCS,Cloud Engineer,1
+ST0434,7.45,64,69,63,Intermediate,71,2,2,48,3,Cyber,Wipro,Data Analyst,1
+ST0435,6.45,52,76,52,Intermediate,96,5,2,97,2,Cloud,Wipro,Cloud Engineer,1
+ST0436,7.15,59,53,65,Beginner,59,3,0,81,4,Cloud,TCS,AI Engineer,1
+ST0437,7.31,52,53,61,Beginner,85,1,2,99,3,Cyber,TCS,Data Analyst,1
+ST0438,9.65,41,84,53,Beginner,74,4,2,57,1,Cyber,Amazon,Cloud Engineer,1
+ST0439,8.03,91,52,49,Intermediate,76,2,1,95,1,Web,TCS,Tester,1
+ST0440,8.19,88,79,73,Advanced,97,5,0,46,5,AI,Amazon,Developer,1
+ST0441,5.54,95,95,43,Intermediate,71,0,1,52,2,Web,Wipro,Tester,1
+ST0442,9.2,63,79,98,Advanced,70,4,1,61,3,Web,Amazon,Tester,1
+ST0443,5.95,75,50,97,Intermediate,59,1,1,74,0,Cyber,Wipro,Data Analyst,1
+ST0444,7.97,80,70,84,Intermediate,67,5,0,82,0,Web,TCS,Developer,1
+ST0445,8.82,48,96,64,Intermediate,80,3,1,89,1,AI,TCS,Tester,1
+ST0446,9.6,77,76,51,Intermediate,78,0,1,76,5,Data,TCS,Developer,1
+ST0447,9.4,44,51,48,Beginner,89,2,2,98,3,Web,TCS,Data Analyst,1
+ST0448,9.73,60,58,85,Intermediate,100,0,1,91,4,Cloud,Infosys,AI Engineer,1
+ST0449,9.42,66,50,63,Beginner,66,1,2,73,2,AI,TCS,Tester,1
+ST0450,9.49,43,81,55,Beginner,94,2,1,67,3,Data,TCS,Tester,1
+ST0451,8.8,88,82,69,Intermediate,92,0,1,42,4,Web,Wipro,Developer,1
+ST0452,8.73,41,59,64,Beginner,62,3,1,42,3,Data,Wipro,Tester,1
+ST0453,7.11,72,94,90,Advanced,77,3,2,48,2,Data,Wipro,AI Engineer,1
+ST0454,6.35,58,57,45,Beginner,78,5,0,98,5,Data,Wipro,Developer,1
+ST0455,5.6,48,91,88,Intermediate,56,1,0,63,1,AI,Wipro,AI Engineer,1
+ST0456,9.03,89,45,95,Intermediate,54,0,2,87,0,Data,TCS,Developer,1
+ST0457,6.19,80,95,69,Advanced,90,2,2,79,0,AI,Wipro,Data Analyst,1
+ST0458,6.38,87,99,45,Intermediate,61,0,2,40,0,Cloud,Wipro,Data Analyst,1
+ST0459,5.72,45,64,60,Beginner,90,4,0,92,3,Web,Wipro,AI Engineer,1
+ST0460,8.61,70,58,86,Intermediate,93,4,0,51,3,Cyber,Infosys,Developer,1
+ST0461,6.27,52,56,49,Beginner,84,4,0,47,5,AI,Wipro,Data Analyst,1
+ST0462,9.23,88,54,50,Intermediate,75,5,2,78,2,Cloud,TCS,Tester,1
+ST0463,6.46,56,92,62,Intermediate,97,1,2,81,0,Data,Wipro,Data Analyst,1
+ST0464,5.78,44,71,62,Beginner,96,0,2,45,3,Cloud,Wipro,Developer,1
+ST0465,6.9,89,98,98,Advanced,73,5,2,83,4,AI,Wipro,Tester,1
+ST0466,8.7,60,68,62,Intermediate,97,3,1,59,3,Cloud,Wipro,AI Engineer,1
+ST0467,9.9,52,54,77,Intermediate,60,0,2,66,2,Cloud,TCS,Tester,1
+ST0468,9.56,94,100,65,Advanced,79,3,1,49,1,Cloud,Google,Developer,1
+ST0469,9.34,90,60,64,Intermediate,90,1,1,40,2,Cloud,Wipro,Data Analyst,1
+ST0470,8.11,51,53,46,Beginner,51,3,1,57,1,Data,Wipro,Developer,1
+ST0471,7.69,50,59,93,Intermediate,85,2,0,71,1,Cyber,Infosys,Cloud Engineer,1
+ST0472,7.41,94,50,71,Intermediate,92,0,1,44,0,Data,Wipro,AI Engineer,1
+ST0473,6.77,55,73,100,Intermediate,81,1,1,40,3,Data,Wipro,Tester,1
+ST0474,8.27,83,79,67,Intermediate,89,0,2,73,1,Data,TCS,Tester,1
+ST0475,9.05,95,48,63,Intermediate,86,3,0,68,0,Data,TCS,Data Analyst,1
+ST0476,6.42,60,84,54,Intermediate,70,5,1,75,2,Data,Wipro,Tester,1
+ST0477,8.57,97,48,60,Intermediate,100,5,2,85,1,Cyber,TCS,Data Analyst,1
+ST0478,9.08,55,71,76,Intermediate,80,0,1,96,4,AI,Infosys,Data Analyst,1
+ST0479,8.24,45,73,71,Intermediate,79,4,2,44,2,Cloud,Wipro,Data Analyst,1
+ST0480,8.98,57,85,49,Intermediate,73,0,1,54,1,AI,Wipro,Tester,1
+ST0481,9.13,70,75,49,Intermediate,100,2,1,60,3,Cyber,Wipro,Data Analyst,1
+ST0482,9.13,81,52,99,Intermediate,88,4,0,86,2,AI,Infosys,AI Engineer,1
+ST0483,9.01,58,55,90,Intermediate,74,3,2,59,0,Data,Wipro,Data Analyst,1
+ST0484,6.8,41,81,81,Intermediate,98,3,0,69,2,Web,Wipro,Cloud Engineer,1
+ST0485,7.94,78,68,88,Intermediate,70,0,1,57,3,Web,Wipro,Cloud Engineer,1
+ST0486,6.75,77,48,60,Intermediate,51,0,0,75,2,Cloud,Wipro,Data Analyst,1
+ST0487,6.89,86,64,75,Intermediate,51,5,1,60,5,Cloud,Wipro,Tester,1
+ST0488,8.2,88,42,81,Intermediate,68,2,2,42,4,Cyber,Wipro,Data Analyst,1
+ST0489,7.69,99,44,48,Intermediate,59,0,2,100,1,Web,TCS,Tester,1
+ST0490,9.78,61,45,66,Beginner,71,0,1,74,3,AI,TCS,Cloud Engineer,1
+ST0491,8.32,65,84,49,Intermediate,85,0,0,50,3,AI,Wipro,Data Analyst,1
+ST0492,6.55,81,83,75,Intermediate,51,0,2,54,5,Cloud,Wipro,Developer,1
+ST0493,6.46,54,100,49,Intermediate,58,4,1,64,2,Cloud,Wipro,AI Engineer,1
+ST0494,8.87,71,41,82,Intermediate,95,5,1,44,4,AI,Infosys,AI Engineer,1
+ST0495,5.66,54,77,71,Intermediate,50,2,2,77,0,Data,Wipro,Data Analyst,1
+ST0496,7.25,49,74,40,Beginner,90,5,2,57,2,Cyber,Wipro,AI Engineer,1
+ST0497,7.21,93,52,88,Intermediate,88,2,1,60,1,Data,Wipro,Developer,1
+ST0498,8.36,68,41,68,Beginner,88,5,2,89,4,Cloud,TCS,Data Analyst,1
+ST0499,6.0,64,91,46,Intermediate,97,1,0,87,4,Data,Wipro,AI Engineer,1
+ST0500,9.1,63,69,43,Beginner,91,5,0,96,4,Data,TCS,AI Engineer,1
+ST0501,5.6,40,53,93,Intermediate,61,2,0,100,3,Cloud,Wipro,Cloud Engineer,1
+ST0502,9.83,78,88,50,Intermediate,81,3,2,58,4,Web,Wipro,AI Engineer,1
+ST0503,5.97,40,94,41,Beginner,89,0,0,99,2,AI,Wipro,Cloud Engineer,1
+ST0504,7.18,76,50,46,Beginner,53,2,0,52,5,Cloud,Wipro,Developer,1
+ST0505,6.73,81,41,59,Intermediate,99,0,0,49,2,Data,Wipro,Data Analyst,1
+ST0506,6.03,80,87,100,Advanced,93,0,1,40,1,AI,Wipro,Data Analyst,1
+ST0507,7.5,96,77,84,Advanced,85,2,1,84,0,Cyber,Infosys,Developer,1
+ST0508,8.72,49,53,44,Beginner,75,5,1,42,0,Cloud,Wipro,Cloud Engineer,1
+ST0509,7.31,40,76,97,Intermediate,52,5,0,85,2,Data,TCS,Data Analyst,1
+ST0510,9.03,41,82,57,Intermediate,62,1,2,91,3,AI,TCS,AI Engineer,1
+ST0511,9.18,67,75,100,Advanced,94,3,0,94,5,AI,Infosys,Tester,1
+ST0512,5.89,63,69,92,Intermediate,80,4,0,82,2,Data,Wipro,AI Engineer,1
+ST0513,6.14,87,80,62,Intermediate,76,1,2,63,3,Cloud,Wipro,Tester,1
+ST0514,6.15,83,88,96,Advanced,81,5,2,63,3,Cloud,Wipro,AI Engineer,1
+ST0515,6.61,48,61,99,Intermediate,72,5,1,88,3,Cyber,Wipro,Developer,1
+ST0516,7.01,98,95,80,Advanced,59,4,1,80,4,Web,TCS,Data Analyst,1
+ST0517,9.8,90,53,92,Intermediate,94,3,0,96,3,AI,Infosys,AI Engineer,1
+ST0518,5.68,46,76,40,Beginner,66,4,2,87,1,Web,Wipro,Cloud Engineer,1
+ST0519,6.01,86,93,91,Advanced,73,4,1,82,4,Cloud,Wipro,AI Engineer,1
+ST0520,7.04,66,84,88,Intermediate,56,1,2,69,5,Web,TCS,Developer,1
+ST0521,9.43,72,91,46,Intermediate,81,1,0,100,5,Data,TCS,Cloud Engineer,1
+ST0522,6.83,53,74,80,Intermediate,56,1,0,41,0,Data,Wipro,Data Analyst,1
+ST0523,6.32,89,83,44,Intermediate,54,2,1,67,0,Data,Wipro,Developer,1
+ST0524,8.57,59,61,64,Intermediate,73,1,1,79,3,Cyber,TCS,AI Engineer,1
+ST0525,8.11,83,71,42,Intermediate,81,2,1,56,0,Cloud,Wipro,AI Engineer,1
+ST0526,8.89,67,84,77,Intermediate,89,2,2,41,3,Cloud,Infosys,Cloud Engineer,1
+ST0527,8.84,45,70,56,Beginner,84,0,0,86,1,AI,TCS,Cloud Engineer,1
+ST0528,8.8,55,78,70,Intermediate,52,2,1,89,4,Cloud,TCS,AI Engineer,1
+ST0529,7.31,40,83,48,Beginner,87,5,0,68,4,AI,TCS,Data Analyst,1
+ST0530,7.54,84,76,64,Intermediate,84,5,2,56,0,Cyber,Wipro,AI Engineer,1
+ST0531,7.66,97,68,58,Intermediate,60,0,1,61,4,Cloud,Wipro,Data Analyst,1
+ST0532,9.76,44,52,70,Beginner,81,1,0,89,3,Web,TCS,Developer,1
+ST0533,6.83,54,61,95,Intermediate,93,4,1,85,1,Cloud,Wipro,Developer,1
+ST0534,6.22,48,87,100,Intermediate,88,4,0,71,3,Data,Wipro,Developer,1
+ST0535,8.62,97,84,63,Advanced,90,4,0,70,3,AI,Google,Cloud Engineer,1
+ST0536,7.95,67,44,44,Beginner,55,2,2,70,2,Cloud,TCS,Data Analyst,1
+ST0537,9.49,96,48,47,Intermediate,51,1,0,51,4,Web,Wipro,AI Engineer,1
+ST0538,7.14,56,70,44,Beginner,100,5,0,66,4,AI,TCS,Developer,1
+ST0539,6.52,49,59,48,Beginner,97,5,1,63,0,AI,Wipro,Developer,1
+ST0540,6.0,82,57,77,Intermediate,83,0,1,60,1,Web,Wipro,Data Analyst,1
+ST0541,6.33,70,70,70,Intermediate,63,0,0,75,3,Cyber,Wipro,Data Analyst,1
+ST0542,8.44,94,72,49,Intermediate,98,0,1,44,4,Cyber,Wipro,Data Analyst,1
+ST0543,8.26,66,93,80,Intermediate,73,1,1,43,3,Cloud,Wipro,Tester,1
+ST0544,8.93,41,52,82,Beginner,96,2,1,78,3,Web,Infosys,Cloud Engineer,1
+ST0545,8.21,90,72,96,Advanced,76,5,2,55,1,Cyber,Infosys,Tester,1
+ST0546,7.69,44,67,78,Intermediate,51,3,0,45,4,Web,Wipro,Tester,1
+ST0547,6.72,57,69,81,Intermediate,71,2,2,60,4,Data,Wipro,AI Engineer,1
+ST0548,7.65,88,95,93,Advanced,94,4,2,99,4,Cyber,Infosys,AI Engineer,1
+ST0549,6.1,61,45,84,Intermediate,81,2,2,79,4,AI,Wipro,Tester,1
+ST0550,9.61,95,58,78,Intermediate,82,1,1,98,2,Web,Infosys,Data Analyst,1
+ST0551,7.03,59,52,92,Intermediate,71,4,2,57,3,Data,Wipro,Cloud Engineer,1
+ST0552,8.45,52,89,79,Intermediate,100,1,2,52,2,Data,Infosys,AI Engineer,1
+ST0553,6.91,91,69,77,Intermediate,83,1,0,86,5,Data,Wipro,Data Analyst,1
+ST0554,8.13,80,93,61,Intermediate,61,5,1,55,2,Cloud,Amazon,Tester,1
+ST0555,9.6,69,74,61,Intermediate,59,2,2,56,0,AI,Wipro,AI Engineer,1
+ST0556,9.83,40,44,52,Beginner,66,3,1,77,4,Data,TCS,AI Engineer,1
+ST0557,7.35,57,43,67,Beginner,90,3,2,70,0,Cloud,TCS,Tester,1
+ST0558,6.03,51,47,63,Beginner,98,0,0,57,0,AI,Wipro,AI Engineer,0
+ST0559,6.68,90,46,99,Intermediate,97,5,1,42,1,Cyber,Wipro,Developer,1
+ST0560,5.99,79,86,57,Intermediate,68,3,0,54,1,Cyber,Wipro,AI Engineer,1
+ST0561,8.81,99,75,62,Intermediate,65,1,0,77,4,Data,TCS,Data Analyst,1
+ST0562,9.05,92,64,53,Intermediate,84,4,0,45,1,Cyber,Wipro,Tester,1
+ST0563,9.06,47,46,55,Beginner,76,1,0,79,3,Web,TCS,Data Analyst,1
+ST0564,6.73,40,55,82,Beginner,69,3,2,94,4,Cloud,Wipro,Data Analyst,1
+ST0565,6.52,94,45,66,Intermediate,95,3,1,87,1,Cloud,Wipro,Cloud Engineer,1
+ST0566,5.6,88,57,53,Intermediate,93,3,1,61,4,Data,Wipro,Cloud Engineer,1
+ST0567,7.73,64,93,68,Intermediate,88,1,1,85,1,AI,TCS,Cloud Engineer,1
+ST0568,6.24,65,53,53,Beginner,70,2,1,55,2,Data,Wipro,Cloud Engineer,1
+ST0569,8.14,70,41,83,Intermediate,86,1,2,44,5,Cloud,Infosys,Cloud Engineer,1
+ST0570,8.02,63,64,41,Beginner,81,3,2,98,3,Cloud,TCS,Cloud Engineer,1
+ST0571,6.62,54,57,63,Beginner,66,3,0,54,1,Cyber,Wipro,AI Engineer,1
+ST0572,7.84,52,94,42,Intermediate,74,2,0,45,1,Web,Wipro,AI Engineer,1
+ST0573,8.56,43,56,45,Beginner,83,2,1,58,1,Web,Wipro,Tester,1
+ST0574,9.33,51,54,66,Beginner,69,1,2,54,0,AI,Wipro,Developer,1
+ST0575,8.02,90,90,95,Advanced,97,1,1,70,4,Cloud,Infosys,Data Analyst,1
+ST0576,5.58,52,78,85,Intermediate,54,0,0,92,2,Web,Wipro,Developer,1
+ST0577,8.93,75,88,63,Intermediate,96,1,0,99,4,Web,TCS,Developer,1
+ST0578,6.93,50,89,57,Intermediate,82,0,2,97,4,AI,Wipro,Data Analyst,1
+ST0579,6.23,70,49,94,Intermediate,58,1,2,76,2,Data,Wipro,Data Analyst,1
+ST0580,7.5,85,47,85,Intermediate,65,1,2,88,4,AI,TCS,Cloud Engineer,1
+ST0581,6.1,58,69,73,Intermediate,81,5,1,74,4,Cloud,Wipro,Cloud Engineer,1
+ST0582,9.73,100,73,62,Intermediate,100,4,2,93,5,Cloud,TCS,AI Engineer,1
+ST0583,9.62,50,72,94,Intermediate,81,1,0,44,1,Cyber,Infosys,Tester,1
+ST0584,6.01,97,66,64,Intermediate,74,2,1,60,0,Cloud,Wipro,Developer,1
+ST0585,6.45,89,80,88,Advanced,59,3,2,48,5,Data,Wipro,Data Analyst,1
+ST0586,6.13,97,54,97,Advanced,78,2,1,69,3,Cloud,Wipro,Data Analyst,1
+ST0587,7.54,66,43,55,Beginner,59,5,0,63,2,AI,Wipro,Cloud Engineer,1
+ST0588,9.5,96,81,95,Advanced,77,0,2,62,2,Cyber,Google,Cloud Engineer,1
+ST0589,5.68,95,94,70,Advanced,54,2,1,59,1,Cyber,Wipro,Developer,1
+ST0590,9.87,49,87,85,Intermediate,85,2,0,72,0,Web,Infosys,Tester,1
+ST0591,5.61,65,61,91,Intermediate,89,3,1,60,4,Data,Wipro,Developer,1
+ST0592,9.03,77,47,96,Intermediate,78,3,1,42,4,Cyber,Infosys,AI Engineer,1
+ST0593,5.8,49,99,92,Advanced,74,2,2,68,5,Data,Wipro,Data Analyst,1
+ST0594,8.85,52,45,79,Beginner,74,2,1,42,1,AI,Wipro,Developer,1
+ST0595,9.7,52,66,76,Intermediate,62,3,0,75,3,Cyber,TCS,Data Analyst,1
+ST0596,5.5,44,50,94,Intermediate,52,2,2,90,3,AI,Wipro,Cloud Engineer,1
+ST0597,9.53,50,99,83,Intermediate,81,0,0,69,5,Data,Infosys,Tester,1
+ST0598,9.24,56,76,75,Intermediate,85,5,1,82,5,Data,Amazon,Data Analyst,1
+ST0599,8.44,93,85,77,Advanced,83,5,1,89,4,Web,Amazon,Developer,1
+ST0600,7.41,57,61,100,Intermediate,82,2,1,65,5,AI,TCS,Tester,1
+ST0601,9.03,56,46,92,Intermediate,59,4,0,96,1,Web,TCS,Data Analyst,1
+ST0602,9.57,84,74,72,Intermediate,73,3,2,66,3,Cyber,TCS,Tester,1
+ST0603,5.86,50,79,70,Intermediate,92,0,1,67,0,Cloud,Wipro,Data Analyst,1
+ST0604,7.32,41,61,100,Intermediate,73,0,1,71,1,Cloud,TCS,AI Engineer,1
+ST0605,6.44,67,94,55,Intermediate,68,1,2,61,1,Web,Wipro,Tester,1
+ST0606,8.11,94,45,46,Intermediate,55,0,2,49,0,Cyber,Wipro,Cloud Engineer,1
+ST0607,9.44,99,90,91,Advanced,94,5,0,40,0,Cloud,Google,Developer,1
+ST0608,6.09,93,63,83,Intermediate,93,5,1,76,5,AI,Wipro,Data Analyst,1
+ST0609,9.43,61,46,42,Beginner,87,0,0,40,4,Web,Wipro,Cloud Engineer,1
+ST0610,9.13,71,46,57,Beginner,87,2,2,44,4,Cyber,Wipro,Data Analyst,1
+ST0611,5.79,78,94,56,Intermediate,60,5,2,46,4,Cloud,Wipro,Data Analyst,1
+ST0612,8.53,42,65,94,Intermediate,71,5,0,70,5,Cloud,TCS,AI Engineer,1
+ST0613,6.85,81,85,92,Advanced,75,3,0,82,2,Data,Wipro,Data Analyst,1
+ST0614,7.53,85,49,42,Beginner,55,0,2,49,0,AI,Wipro,Data Analyst,1
+ST0615,6.16,44,58,89,Intermediate,71,5,1,55,4,Cloud,Wipro,Cloud Engineer,1
+ST0616,6.04,81,82,100,Advanced,92,4,2,59,4,Web,Wipro,Developer,1
+ST0617,7.1,65,52,62,Beginner,54,0,0,64,2,Web,Wipro,Cloud Engineer,1
+ST0618,8.4,65,90,85,Advanced,70,3,0,87,2,Cloud,TCS,AI Engineer,1
+ST0619,9.32,51,40,95,Intermediate,100,1,1,45,3,Cloud,Infosys,Data Analyst,1
+ST0620,5.68,48,55,72,Beginner,88,3,1,86,1,Web,Wipro,Developer,1
+ST0621,8.89,80,63,85,Intermediate,71,4,1,40,2,AI,Wipro,AI Engineer,1
+ST0622,6.39,49,61,83,Intermediate,92,5,2,57,4,Cyber,Wipro,AI Engineer,1
+ST0623,9.87,79,99,79,Advanced,62,3,2,69,0,Cyber,TCS,Tester,1
+ST0624,7.87,88,69,42,Intermediate,68,2,0,77,3,AI,TCS,Cloud Engineer,1
+ST0625,9.59,98,96,78,Advanced,86,1,1,54,4,Cloud,Google,Tester,1
+ST0626,9.42,94,42,92,Intermediate,64,5,2,65,2,Data,TCS,AI Engineer,1
+ST0627,6.51,54,100,92,Advanced,78,1,1,67,0,AI,Wipro,Tester,1
+ST0628,7.86,97,74,100,Advanced,76,0,2,90,5,Data,Infosys,Developer,1
+ST0629,7.69,77,53,74,Intermediate,92,4,1,94,0,Web,TCS,AI Engineer,1
+ST0630,8.69,51,74,81,Intermediate,62,0,2,45,3,Data,Wipro,Cloud Engineer,1
+ST0631,5.59,48,99,87,Intermediate,96,2,0,58,5,Data,Wipro,Data Analyst,1
+ST0632,9.49,53,86,50,Intermediate,73,0,1,74,2,Cyber,TCS,Developer,1
+ST0633,9.82,95,47,94,Intermediate,50,1,0,51,2,AI,Wipro,Tester,1
+ST0634,6.03,89,93,89,Advanced,84,3,2,70,0,Cyber,Wipro,Developer,1
+ST0635,7.07,45,62,51,Beginner,74,1,2,86,2,AI,TCS,Developer,1
+ST0636,9.87,50,49,61,Beginner,60,4,2,52,4,Cloud,Wipro,Developer,1
+ST0637,7.0,64,90,88,Advanced,77,0,2,53,3,Web,Wipro,AI Engineer,1
+ST0638,8.3,89,77,87,Advanced,94,0,2,93,1,Cloud,Infosys,Cloud Engineer,1
+ST0639,7.2,81,63,52,Intermediate,52,0,1,40,1,Cyber,Wipro,Developer,1
+ST0640,9.85,99,63,81,Advanced,71,3,2,60,0,Cloud,Google,Data Analyst,1
+ST0641,9.21,78,73,75,Intermediate,99,0,2,70,1,Cloud,Infosys,AI Engineer,1
+ST0642,8.69,61,47,79,Intermediate,52,5,1,59,1,Cyber,Wipro,Tester,1
+ST0643,5.67,46,43,100,Intermediate,69,5,0,56,5,Cloud,Wipro,Tester,1
+ST0644,7.0,66,44,73,Intermediate,73,0,1,87,2,Data,TCS,Developer,1
+ST0645,5.62,58,60,51,Beginner,95,0,0,78,4,Cyber,Wipro,Tester,1
+ST0646,6.0,56,89,61,Intermediate,70,0,0,53,4,Cyber,Wipro,Data Analyst,1
+ST0647,5.72,59,93,88,Advanced,85,4,0,75,5,Cyber,Wipro,Tester,1
+ST0648,9.49,82,59,46,Intermediate,75,0,1,45,3,Data,Wipro,Developer,1
+ST0649,6.1,46,100,100,Advanced,87,0,0,42,3,Cloud,Wipro,Cloud Engineer,1
+ST0650,7.88,56,50,77,Intermediate,85,1,0,50,2,Web,Infosys,Developer,1
+ST0651,8.28,41,70,53,Beginner,96,5,0,87,1,Cyber,TCS,Cloud Engineer,1
+ST0652,5.52,73,96,57,Intermediate,86,5,0,75,3,Web,Wipro,Cloud Engineer,1
+ST0653,6.43,82,64,52,Intermediate,83,2,1,65,1,Cyber,Wipro,AI Engineer,1
+ST0654,6.77,55,79,94,Intermediate,57,5,1,81,2,Cyber,Wipro,Developer,1
+ST0655,9.8,65,77,52,Intermediate,97,2,2,76,1,Web,TCS,Developer,1
+ST0656,9.76,55,48,85,Intermediate,52,1,0,42,5,AI,Wipro,Data Analyst,1
+ST0657,9.75,57,47,76,Intermediate,50,5,0,47,5,AI,Wipro,Developer,1
+ST0658,7.0,68,49,49,Beginner,96,5,0,60,2,Cloud,Wipro,AI Engineer,1
+ST0659,8.49,68,82,52,Intermediate,90,1,0,62,3,Web,Wipro,Cloud Engineer,1
+ST0660,7.65,57,67,43,Beginner,66,0,1,50,3,AI,Wipro,Cloud Engineer,1
+ST0661,7.81,53,66,47,Beginner,68,1,1,51,2,Cloud,Wipro,Cloud Engineer,1
+ST0662,8.96,73,44,77,Intermediate,79,2,1,54,5,Cloud,Infosys,Tester,1
+ST0663,9.19,64,57,50,Beginner,80,1,1,41,1,Web,Wipro,Cloud Engineer,1
+ST0664,6.46,100,75,72,Advanced,91,1,0,86,2,Data,Wipro,Tester,1
+ST0665,8.54,57,95,82,Intermediate,83,2,2,41,3,AI,Infosys,Developer,1
+ST0666,6.56,58,56,91,Intermediate,65,5,2,76,4,Cyber,Wipro,Cloud Engineer,1
+ST0667,9.8,40,49,41,Beginner,70,5,2,76,3,Data,TCS,Cloud Engineer,1
+ST0668,6.35,46,86,59,Intermediate,96,3,1,91,5,Data,Wipro,Data Analyst,1
+ST0669,8.27,82,93,78,Advanced,86,4,1,64,0,Cloud,Amazon,Data Analyst,1
+ST0670,9.42,60,42,94,Intermediate,71,2,1,74,1,Data,TCS,Data Analyst,1
+ST0671,7.4,75,41,84,Intermediate,54,0,2,54,1,Cloud,Wipro,Data Analyst,1
+ST0672,7.56,74,87,44,Intermediate,56,5,2,85,3,Web,TCS,Data Analyst,1
+ST0673,6.46,46,42,56,Beginner,50,4,1,57,0,Cyber,Wipro,Data Analyst,1
+ST0674,5.91,99,55,79,Intermediate,57,0,1,74,4,Web,Wipro,Cloud Engineer,1
+ST0675,8.53,74,50,82,Intermediate,98,5,2,99,0,Cloud,Infosys,Cloud Engineer,1
+ST0676,9.4,46,45,72,Beginner,87,1,2,40,2,Cloud,Wipro,Tester,1
+ST0677,8.81,75,84,50,Intermediate,51,5,0,76,5,AI,Amazon,Data Analyst,1
+ST0678,6.26,50,54,87,Intermediate,52,5,0,92,1,Web,Wipro,Data Analyst,1
+ST0679,6.8,43,82,68,Intermediate,64,4,0,47,0,Web,Wipro,Tester,1
+ST0680,9.17,67,49,84,Intermediate,54,1,1,40,3,Web,Wipro,Developer,1
+ST0681,7.85,83,93,97,Advanced,76,0,0,53,1,AI,Infosys,Cloud Engineer,1
+ST0682,5.98,54,84,92,Intermediate,60,2,2,85,4,Cyber,Wipro,AI Engineer,1
+ST0683,9.46,98,77,61,Intermediate,78,1,2,82,4,Cyber,TCS,Cloud Engineer,1
+ST0684,7.37,79,93,90,Advanced,78,2,1,78,2,Web,TCS,Data Analyst,1
+ST0685,7.29,64,89,74,Intermediate,79,0,2,90,0,Web,TCS,Data Analyst,1
+ST0686,8.74,74,100,94,Advanced,57,4,1,98,3,Cyber,Amazon,Developer,1
+ST0687,7.78,74,96,54,Intermediate,58,1,0,94,4,Cyber,TCS,Developer,1
+ST0688,6.56,75,45,61,Intermediate,83,4,0,56,2,Data,Wipro,Data Analyst,1
+ST0689,9.14,42,67,71,Intermediate,63,1,0,80,5,AI,TCS,Data Analyst,1
+ST0690,8.25,44,67,86,Intermediate,90,4,0,88,5,Data,Infosys,Data Analyst,1
+ST0691,8.5,94,61,41,Intermediate,52,0,0,84,5,AI,TCS,Developer,1
+ST0692,6.92,88,87,91,Advanced,90,4,0,84,0,Web,Wipro,Developer,1
+ST0693,7.43,97,74,81,Advanced,73,0,2,78,5,AI,TCS,Tester,1
+ST0694,6.88,83,47,90,Intermediate,82,5,1,56,2,Web,Wipro,AI Engineer,1
+ST0695,9.08,78,82,76,Intermediate,84,3,1,73,3,AI,Infosys,Data Analyst,1
+ST0696,9.13,58,72,79,Intermediate,100,0,1,70,3,AI,Infosys,Cloud Engineer,1
+ST0697,7.56,42,78,43,Beginner,50,5,1,64,1,Data,Wipro,Developer,1
+ST0698,7.09,73,57,73,Intermediate,59,3,1,47,4,Web,Wipro,Data Analyst,1
+ST0699,9.01,72,54,60,Intermediate,73,5,0,59,2,Web,Wipro,Cloud Engineer,1
+ST0700,8.71,75,85,42,Intermediate,90,3,0,53,3,Web,Wipro,AI Engineer,1
+ST0701,9.27,75,69,79,Intermediate,72,0,2,100,5,Cyber,TCS,Data Analyst,1
+ST0702,5.78,57,91,43,Intermediate,57,3,1,47,4,Cyber,Wipro,Developer,1
+ST0703,6.65,86,56,94,Intermediate,91,1,2,71,3,Web,Wipro,Data Analyst,1
+ST0704,7.16,88,52,73,Intermediate,91,0,1,55,2,Web,Wipro,Data Analyst,1
+ST0705,8.57,79,83,58,Intermediate,96,1,2,81,4,Data,TCS,Tester,1
+ST0706,6.2,55,96,66,Intermediate,98,5,0,86,2,Cyber,Wipro,Data Analyst,1
+ST0707,5.96,89,56,45,Intermediate,79,0,1,100,2,Cloud,Wipro,Tester,1
+ST0708,9.66,63,88,58,Intermediate,52,1,1,86,1,Data,TCS,AI Engineer,1
+ST0709,8.51,58,52,95,Intermediate,96,0,2,70,0,Cloud,Infosys,Cloud Engineer,1
+ST0710,8.99,95,58,72,Intermediate,86,4,2,89,0,Web,TCS,Tester,1
+ST0711,6.56,84,72,73,Intermediate,61,2,1,48,5,Cloud,Wipro,Developer,1
+ST0712,8.46,61,42,58,Beginner,93,5,0,55,2,Web,Wipro,Data Analyst,1
+ST0713,9.77,92,62,52,Intermediate,83,2,2,96,2,AI,TCS,Data Analyst,1
+ST0714,9.05,91,46,45,Intermediate,56,5,2,73,3,Cloud,TCS,AI Engineer,1
+ST0715,5.71,52,55,77,Intermediate,55,5,2,71,1,Web,Wipro,Cloud Engineer,1
+ST0716,8.33,54,42,96,Intermediate,76,0,2,45,0,Cyber,Infosys,Cloud Engineer,1
+ST0717,8.84,60,64,46,Beginner,79,4,1,86,4,Cyber,TCS,Developer,1
+ST0718,9.51,53,92,41,Intermediate,51,4,0,89,2,Cloud,Amazon,AI Engineer,1
+ST0719,6.06,78,73,99,Advanced,50,1,2,61,3,Cloud,Wipro,Tester,1
+ST0720,8.71,92,78,47,Intermediate,96,3,0,83,4,Web,TCS,Tester,1
+ST0721,8.18,62,48,96,Intermediate,53,0,1,44,4,AI,Wipro,AI Engineer,1
+ST0722,6.76,74,58,54,Intermediate,64,3,2,61,3,AI,Wipro,Data Analyst,1
+ST0723,8.83,66,52,50,Beginner,96,1,0,78,4,Cyber,TCS,Developer,1
+ST0724,6.56,57,61,61,Beginner,76,0,0,99,2,AI,Wipro,Data Analyst,1
+ST0725,7.79,66,100,87,Advanced,52,2,2,89,0,Data,TCS,Cloud Engineer,1
+ST0726,9.62,67,67,90,Intermediate,97,0,2,46,5,AI,Infosys,Cloud Engineer,1
+ST0727,8.93,41,100,42,Intermediate,62,0,2,63,1,Cloud,Wipro,AI Engineer,1
+ST0728,5.89,95,88,41,Intermediate,74,1,2,44,3,Data,Wipro,Developer,1
+ST0729,9.69,89,53,56,Intermediate,71,2,0,72,3,Cyber,TCS,Cloud Engineer,1
+ST0730,8.02,71,80,94,Advanced,81,3,2,97,5,Web,Infosys,Data Analyst,1
+ST0731,9.83,93,56,58,Intermediate,97,0,0,59,1,Cyber,Wipro,AI Engineer,1
+ST0732,9.83,89,52,61,Intermediate,69,1,1,98,5,Cyber,TCS,Data Analyst,1
+ST0733,7.29,53,54,81,Intermediate,73,4,2,43,0,AI,Wipro,Cloud Engineer,1
+ST0734,8.54,41,78,92,Intermediate,53,4,1,77,4,AI,Amazon,Tester,1
+ST0735,8.03,99,41,85,Intermediate,78,2,2,65,1,Cyber,Infosys,AI Engineer,1
+ST0736,9.65,66,89,79,Intermediate,86,3,2,93,2,Cyber,Infosys,AI Engineer,1
+ST0737,8.78,83,83,88,Advanced,79,0,2,49,2,Cyber,Google,AI Engineer,1
+ST0738,7.19,100,76,55,Intermediate,59,2,2,58,0,AI,Wipro,Tester,1
+ST0739,8.01,90,94,52,Intermediate,61,1,0,93,1,Web,TCS,Data Analyst,1
+ST0740,8.92,67,65,76,Intermediate,85,0,1,84,4,AI,Infosys,Cloud Engineer,1
+ST0741,6.18,80,47,69,Intermediate,98,3,0,68,5,Web,Wipro,Tester,1
+ST0742,7.97,86,54,73,Intermediate,88,1,1,82,5,Cyber,TCS,Data Analyst,1
+ST0743,9.45,73,48,82,Intermediate,85,0,1,97,0,Data,Infosys,Developer,1
+ST0744,9.82,97,84,76,Advanced,89,3,1,75,0,Web,Google,AI Engineer,1
+ST0745,8.86,74,83,49,Intermediate,77,5,1,90,0,Cyber,Amazon,AI Engineer,1
+ST0746,7.16,66,80,44,Intermediate,63,0,2,91,3,Cloud,TCS,Data Analyst,1
+ST0747,8.87,91,73,60,Intermediate,86,2,0,93,2,Web,TCS,Cloud Engineer,1
+ST0748,7.88,55,77,90,Intermediate,99,2,2,80,2,AI,Infosys,Data Analyst,1
+ST0749,7.61,54,40,40,Beginner,92,4,1,65,4,Cloud,TCS,Developer,1
+ST0750,6.01,88,64,72,Intermediate,62,0,0,52,5,Cyber,Wipro,Developer,1
+ST0751,5.71,44,64,73,Intermediate,53,4,2,45,2,Data,Wipro,Developer,1
+ST0752,9.27,60,43,69,Beginner,76,1,2,52,4,Cyber,Wipro,Cloud Engineer,1
+ST0753,8.26,43,86,63,Intermediate,64,5,1,41,2,Cloud,Amazon,Cloud Engineer,1
+ST0754,8.13,65,50,43,Beginner,95,3,0,65,5,Cloud,TCS,AI Engineer,1
+ST0755,6.1,41,75,91,Intermediate,55,5,1,80,5,Cloud,Wipro,Developer,1
+ST0756,9.82,76,84,99,Advanced,88,0,1,65,0,Cyber,Infosys,Tester,1
+ST0757,5.8,52,52,52,Beginner,79,1,0,99,1,Data,Wipro,Data Analyst,1
+ST0758,6.39,98,65,46,Intermediate,79,4,0,40,3,Web,Wipro,Developer,1
+ST0759,5.85,50,40,64,Beginner,57,1,1,92,1,Cyber,Wipro,Data Analyst,1
+ST0760,7.56,74,76,62,Intermediate,74,0,0,68,1,AI,TCS,Tester,1
+ST0761,6.85,77,43,86,Intermediate,60,4,1,49,0,Cloud,Wipro,AI Engineer,1
+ST0762,5.69,92,46,67,Intermediate,67,2,0,68,1,Web,Wipro,Developer,1
+ST0763,7.25,74,46,99,Intermediate,59,3,2,82,3,Cyber,TCS,Data Analyst,1
+ST0764,5.83,93,50,80,Intermediate,55,3,2,92,4,Web,Wipro,Data Analyst,1
+ST0765,6.65,99,66,50,Intermediate,86,4,1,93,5,Cloud,Wipro,Cloud Engineer,1
+ST0766,6.53,67,95,92,Advanced,64,4,0,94,0,Cyber,Wipro,AI Engineer,1
+ST0767,8.5,60,66,41,Beginner,71,1,2,87,3,AI,TCS,AI Engineer,1
+ST0768,7.9,80,67,65,Intermediate,93,0,1,84,3,AI,TCS,Cloud Engineer,1
+ST0769,6.54,65,73,89,Intermediate,59,0,1,64,0,Cyber,Wipro,Developer,1
+ST0770,8.4,50,51,54,Beginner,90,2,1,50,5,AI,Wipro,Tester,1
+ST0771,5.57,61,74,68,Intermediate,56,5,1,76,3,Web,Wipro,AI Engineer,1
+ST0772,8.37,99,51,44,Intermediate,86,1,1,65,4,Cloud,TCS,Developer,1
+ST0773,7.95,74,89,83,Advanced,67,1,1,78,4,Cyber,TCS,AI Engineer,1
+ST0774,9.32,100,50,48,Intermediate,52,2,0,84,4,Web,TCS,Cloud Engineer,1
+ST0775,9.79,78,85,84,Advanced,66,4,1,48,5,Data,Amazon,Tester,1
+ST0776,9.22,79,72,75,Intermediate,90,0,2,58,0,Data,Infosys,AI Engineer,1
+ST0777,7.73,91,88,98,Advanced,52,5,2,45,3,Data,Wipro,Data Analyst,1
+ST0778,9.44,65,68,64,Intermediate,80,1,2,51,5,AI,Wipro,Cloud Engineer,1
+ST0779,6.71,89,44,79,Intermediate,54,5,2,69,5,Cloud,Wipro,AI Engineer,1
+ST0780,7.67,74,49,94,Intermediate,89,4,1,71,4,Web,Infosys,Tester,1
+ST0781,7.77,52,71,87,Intermediate,52,5,2,83,2,Cyber,TCS,Cloud Engineer,1
+ST0782,8.33,83,80,90,Advanced,65,2,0,57,5,AI,Wipro,Cloud Engineer,1
+ST0783,7.18,79,61,83,Intermediate,79,4,0,83,0,AI,TCS,Tester,1
+ST0784,9.46,51,89,87,Intermediate,71,2,1,51,2,Cyber,Wipro,Cloud Engineer,1
+ST0785,8.11,52,48,62,Beginner,89,2,0,55,5,Web,Wipro,AI Engineer,1
+ST0786,9.23,90,65,93,Advanced,64,1,2,99,4,AI,Google,Cloud Engineer,1
+ST0787,6.22,45,83,83,Intermediate,70,1,2,86,2,Cloud,Wipro,Tester,1
+ST0788,7.21,76,50,65,Intermediate,87,1,2,61,1,Cyber,Wipro,Tester,1
+ST0789,5.95,95,100,72,Advanced,56,4,2,63,3,Data,Wipro,Cloud Engineer,1
+ST0790,7.78,64,100,94,Advanced,85,2,0,60,4,Cloud,Infosys,Tester,1
+ST0791,6.49,52,59,80,Intermediate,89,0,2,92,4,Cyber,Wipro,Developer,1
+ST0792,9.52,78,70,50,Intermediate,53,1,2,61,5,Cyber,Wipro,Tester,1
+ST0793,8.99,45,93,63,Intermediate,63,3,1,60,0,Data,Wipro,Developer,1
+ST0794,6.94,60,52,46,Beginner,63,5,0,79,2,Web,Wipro,Cloud Engineer,1
+ST0795,8.7,100,73,46,Intermediate,65,3,1,42,2,AI,Wipro,Tester,1
+ST0796,9.69,49,84,95,Intermediate,91,0,1,42,0,Data,Infosys,Cloud Engineer,1
+ST0797,7.18,73,100,47,Intermediate,94,4,2,75,3,AI,TCS,Data Analyst,1
+ST0798,8.83,40,57,63,Beginner,58,1,2,75,4,Data,TCS,Data Analyst,1
+ST0799,9.42,99,61,75,Intermediate,99,3,1,60,0,Cyber,Infosys,Cloud Engineer,1
+ST0800,8.99,68,74,68,Intermediate,67,2,0,71,1,Data,TCS,Tester,1
+ST0801,9.83,97,82,57,Intermediate,84,5,1,77,5,Cloud,Amazon,Tester,1
+ST0802,8.97,93,79,58,Intermediate,61,4,0,79,2,AI,Amazon,Cloud Engineer,1
+ST0803,9.84,41,48,99,Intermediate,50,0,0,91,1,Data,TCS,Data Analyst,1
+ST0804,8.08,96,54,44,Intermediate,65,1,2,91,0,Data,TCS,Developer,1
+ST0805,6.42,60,61,70,Intermediate,52,4,0,80,5,Cloud,Wipro,Data Analyst,1
+ST0806,8.5,58,59,58,Beginner,83,4,2,64,3,Cyber,Wipro,Cloud Engineer,1
+ST0807,6.13,94,84,99,Advanced,64,3,1,90,5,Cloud,Wipro,Cloud Engineer,1
+ST0808,6.16,40,48,63,Beginner,82,5,2,98,1,Data,Wipro,Data Analyst,1
+ST0809,9.68,44,73,53,Beginner,61,5,2,87,0,Web,TCS,Developer,1
+ST0810,6.06,78,49,96,Intermediate,91,0,2,79,2,AI,Wipro,Cloud Engineer,1
+ST0811,8.75,96,45,73,Intermediate,65,3,1,50,3,Web,Wipro,Cloud Engineer,1
+ST0812,7.02,74,50,89,Intermediate,80,3,2,45,5,Cloud,Wipro,Data Analyst,1
+ST0813,9.46,70,69,60,Intermediate,66,5,1,80,4,Data,TCS,Data Analyst,1
+ST0814,7.17,95,76,100,Advanced,52,2,0,45,4,Cyber,Wipro,Cloud Engineer,1
+ST0815,9.46,75,55,86,Intermediate,56,3,0,95,4,Web,TCS,Developer,1
+ST0816,8.34,51,44,69,Beginner,93,1,0,90,3,Web,TCS,AI Engineer,1
+ST0817,9.75,93,99,41,Intermediate,70,1,0,76,1,Cyber,TCS,Data Analyst,1
+ST0818,8.76,96,50,46,Intermediate,96,3,1,94,5,Cyber,TCS,Tester,1
+ST0819,6.54,75,49,55,Beginner,60,2,2,84,2,Web,Wipro,AI Engineer,1
+ST0820,6.39,75,100,59,Intermediate,67,3,0,86,3,Cloud,Wipro,Data Analyst,1
+ST0821,6.21,65,58,55,Beginner,51,4,1,95,2,Data,Wipro,Cloud Engineer,1
+ST0822,8.19,86,47,51,Intermediate,78,4,2,40,3,Web,Wipro,Data Analyst,1
+ST0823,7.44,50,43,61,Beginner,65,5,2,88,3,Cyber,TCS,Developer,1
+ST0824,6.44,85,97,92,Advanced,70,1,2,100,4,Cyber,Wipro,Data Analyst,1
+ST0825,6.16,91,83,88,Advanced,56,1,1,86,3,AI,Wipro,Data Analyst,1
+ST0826,6.26,96,42,56,Intermediate,98,4,1,91,4,Cloud,Wipro,AI Engineer,1
+ST0827,7.73,76,68,62,Intermediate,93,1,2,86,5,Data,TCS,Tester,1
+ST0828,6.31,80,74,65,Intermediate,53,0,0,57,0,Data,Wipro,Cloud Engineer,1
+ST0829,8.34,92,76,94,Advanced,100,4,1,69,0,AI,Amazon,Data Analyst,1
+ST0830,9.7,95,86,76,Advanced,55,0,0,76,5,Web,Google,Tester,1
+ST0831,8.42,45,59,52,Beginner,80,2,2,72,5,Web,TCS,AI Engineer,1
+ST0832,9.12,98,40,76,Intermediate,76,3,0,83,1,Cyber,Infosys,Developer,1
+ST0833,8.18,47,49,65,Beginner,53,5,0,49,5,AI,Wipro,Data Analyst,1
+ST0834,6.02,83,99,84,Advanced,79,3,1,48,5,AI,Wipro,AI Engineer,1
+ST0835,8.89,83,45,47,Beginner,57,3,1,48,0,Web,Wipro,Developer,1
+ST0836,8.22,42,68,48,Beginner,96,2,2,99,5,Cyber,TCS,Data Analyst,1
+ST0837,6.37,79,87,86,Advanced,63,0,1,52,4,Cloud,Wipro,Tester,1
+ST0838,6.42,40,82,51,Beginner,79,5,2,89,2,Cyber,Wipro,Data Analyst,1
+ST0839,8.86,58,51,46,Beginner,55,2,0,83,4,Cloud,TCS,Data Analyst,1
+ST0840,9.56,95,40,76,Intermediate,92,2,0,78,1,Data,Infosys,Data Analyst,1
+ST0841,5.58,92,77,52,Intermediate,94,2,1,64,5,AI,Wipro,Data Analyst,1
+ST0842,8.65,76,78,62,Intermediate,58,5,2,92,3,AI,Amazon,Data Analyst,1
+ST0843,9.76,47,49,57,Beginner,62,3,1,60,4,Cyber,Wipro,Cloud Engineer,1
+ST0844,6.85,99,48,53,Intermediate,51,2,0,89,5,Web,Wipro,Data Analyst,1
+ST0845,9.86,99,43,67,Intermediate,57,2,2,70,1,Web,TCS,Cloud Engineer,1
+ST0846,6.72,50,78,79,Intermediate,53,3,2,45,5,Cloud,Wipro,AI Engineer,1
+ST0847,5.6,54,48,48,Beginner,68,4,2,61,0,Data,Wipro,Data Analyst,1
+ST0848,9.14,83,80,81,Advanced,50,1,2,95,5,Data,Google,Data Analyst,1
+ST0849,5.76,41,79,63,Intermediate,75,3,2,68,5,Data,Wipro,Tester,1
+ST0850,8.24,63,68,77,Intermediate,93,2,1,67,2,Web,Infosys,Tester,1
+ST0851,7.61,46,48,93,Intermediate,66,3,1,47,0,AI,Wipro,Developer,1
+ST0852,8.88,91,90,72,Advanced,57,0,0,91,0,Cloud,Google,Data Analyst,1
+ST0853,5.94,65,57,88,Intermediate,55,3,0,73,3,AI,Wipro,Developer,1
+ST0854,7.77,91,86,82,Advanced,73,3,0,77,1,AI,TCS,Tester,1
+ST0855,8.6,69,45,52,Beginner,82,0,1,46,3,Web,Wipro,Cloud Engineer,1
+ST0856,8.64,61,45,43,Beginner,68,2,2,71,2,Data,TCS,Cloud Engineer,1
+ST0857,6.27,85,52,41,Beginner,51,4,1,62,1,Cyber,Wipro,Tester,1
+ST0858,7.47,85,67,78,Intermediate,66,3,0,47,1,Cyber,Wipro,Tester,1
+ST0859,6.38,82,91,95,Advanced,99,1,2,50,3,Cloud,Wipro,Cloud Engineer,1
+ST0860,9.41,67,92,49,Intermediate,55,2,2,73,0,Web,TCS,Cloud Engineer,1
+ST0861,5.58,43,57,65,Beginner,76,3,0,61,2,Cyber,Wipro,Developer,1
+ST0862,9.0,43,68,77,Intermediate,81,5,1,98,0,Data,Infosys,Developer,1
+ST0863,8.8,56,77,55,Intermediate,84,4,0,76,5,Data,Amazon,Developer,1
+ST0864,6.89,82,85,44,Intermediate,70,1,0,79,2,Cyber,Wipro,Developer,1
+ST0865,9.05,59,81,93,Intermediate,88,3,1,73,4,Cloud,Infosys,Developer,1
+ST0866,6.37,77,68,83,Intermediate,57,3,1,75,4,Data,Wipro,Cloud Engineer,1
+ST0867,9.5,46,49,53,Beginner,81,2,0,70,3,Cyber,TCS,Data Analyst,1
+ST0868,6.53,51,88,60,Intermediate,77,1,0,84,5,Cyber,Wipro,AI Engineer,1
+ST0869,6.77,76,98,47,Intermediate,89,3,0,85,0,Data,Wipro,Cloud Engineer,1
+ST0870,9.23,82,48,41,Beginner,63,3,0,69,4,Cyber,TCS,Developer,1
+ST0871,5.89,43,93,50,Intermediate,92,5,2,80,0,Data,Wipro,AI Engineer,1
+ST0872,9.65,91,45,55,Intermediate,73,5,2,76,4,Cyber,TCS,AI Engineer,1
+ST0873,9.39,89,77,68,Intermediate,59,0,0,41,3,Cyber,Wipro,AI Engineer,1
+ST0874,9.74,99,82,72,Advanced,51,0,2,97,3,Data,Google,AI Engineer,1
+ST0875,6.11,88,47,68,Intermediate,72,4,2,99,5,Web,Wipro,Cloud Engineer,1
+ST0876,9.78,63,68,99,Intermediate,50,4,0,91,0,AI,TCS,AI Engineer,1
+ST0877,5.71,70,60,70,Intermediate,92,0,0,64,1,Cyber,Wipro,Tester,1
+ST0878,8.12,45,88,81,Intermediate,92,0,0,97,4,Cloud,Infosys,Tester,1
+ST0879,8.98,78,82,67,Intermediate,85,4,0,86,3,Cloud,Amazon,Cloud Engineer,1
+ST0880,8.42,43,57,42,Beginner,87,2,0,47,5,Data,Wipro,AI Engineer,1
+ST0881,7.36,62,67,42,Beginner,81,4,2,51,1,Cloud,Wipro,AI Engineer,1
+ST0882,7.96,61,86,64,Intermediate,72,0,1,91,4,Cloud,TCS,Tester,1
+ST0883,8.32,96,78,99,Advanced,76,5,2,93,2,Cyber,Amazon,Cloud Engineer,1
+ST0884,7.91,86,56,99,Advanced,89,3,0,68,2,Cyber,Infosys,Data Analyst,1
+ST0885,5.78,40,49,75,Beginner,71,0,1,50,1,Data,Wipro,Data Analyst,0
+ST0886,9.13,66,57,74,Intermediate,84,1,0,76,4,Web,TCS,AI Engineer,1
+ST0887,7.26,84,72,54,Intermediate,89,0,1,56,1,Cloud,Wipro,Data Analyst,1
+ST0888,9.86,88,73,68,Intermediate,88,4,0,41,3,Cyber,Wipro,Developer,1
+ST0889,6.82,53,93,47,Intermediate,87,5,0,82,2,Cyber,Wipro,Data Analyst,1
+ST0890,8.64,46,54,53,Beginner,80,5,1,61,0,Web,Wipro,Developer,1
+ST0891,9.54,60,75,72,Intermediate,56,3,1,41,5,Web,Wipro,Tester,1
+ST0892,8.8,71,49,56,Beginner,57,4,0,60,3,AI,Wipro,Tester,1
+ST0893,6.7,90,76,66,Intermediate,75,0,1,70,5,AI,Wipro,Data Analyst,1
+ST0894,8.58,78,74,76,Intermediate,98,4,2,74,0,Cyber,Infosys,Cloud Engineer,1
+ST0895,7.53,75,49,46,Beginner,67,0,1,66,2,Cyber,TCS,Data Analyst,1
+ST0896,9.19,79,51,98,Intermediate,75,5,1,74,2,Cloud,Infosys,AI Engineer,1
+ST0897,8.22,98,55,84,Intermediate,87,3,2,75,4,Cloud,Infosys,AI Engineer,1
+ST0898,7.18,59,84,97,Advanced,55,2,1,56,4,Data,Wipro,Developer,1
+ST0899,6.05,48,86,78,Intermediate,93,1,0,89,5,Cloud,Wipro,Data Analyst,1
+ST0900,8.57,64,96,84,Advanced,52,2,0,70,0,AI,TCS,Developer,1
+ST0901,6.5,78,74,88,Advanced,99,4,1,66,1,Data,Wipro,Cloud Engineer,1
+ST0902,9.79,81,48,46,Beginner,82,4,1,63,2,Cyber,Wipro,Cloud Engineer,1
+ST0903,7.64,43,41,78,Beginner,91,5,2,91,2,Web,Infosys,AI Engineer,1
+ST0904,9.77,56,51,43,Beginner,68,3,1,95,5,Data,TCS,AI Engineer,1
+ST0905,7.41,71,66,43,Intermediate,70,3,1,40,1,Data,Wipro,Cloud Engineer,1
+ST0906,9.31,71,88,68,Intermediate,71,4,0,68,4,Data,Amazon,Data Analyst,1
+ST0907,6.35,72,91,78,Advanced,51,3,0,94,1,Data,Wipro,Cloud Engineer,1
+ST0908,9.35,90,48,94,Intermediate,90,1,1,84,2,Data,Infosys,Developer,1
+ST0909,7.24,61,78,78,Intermediate,72,1,0,84,0,Cloud,TCS,Data Analyst,1
+ST0910,6.02,49,58,51,Beginner,98,3,1,84,3,Cloud,Wipro,Cloud Engineer,1
+ST0911,6.09,60,79,44,Intermediate,74,0,0,51,0,Data,Wipro,Developer,1
+ST0912,7.14,94,72,92,Advanced,66,4,2,64,5,AI,Wipro,AI Engineer,1
+ST0913,5.57,70,77,73,Intermediate,75,3,2,75,3,Web,Wipro,Developer,1
+ST0914,6.26,78,96,100,Advanced,72,3,0,68,2,Web,Wipro,Tester,1
+ST0915,9.25,80,91,67,Intermediate,54,1,2,98,0,Web,TCS,Data Analyst,1
+ST0916,7.83,54,87,88,Intermediate,80,2,0,62,3,Cyber,Infosys,AI Engineer,1
+ST0917,5.71,75,62,92,Intermediate,90,1,1,100,2,Cyber,Wipro,Tester,1
+ST0918,6.06,82,75,84,Advanced,98,1,2,96,2,Data,Wipro,Tester,1
+ST0919,5.71,83,100,67,Advanced,66,2,2,58,2,Cloud,Wipro,Data Analyst,1
+ST0920,9.33,94,96,44,Intermediate,57,1,0,99,1,Cloud,TCS,AI Engineer,1
+ST0921,8.21,87,86,71,Advanced,93,4,2,68,0,Cloud,Amazon,Data Analyst,1
+ST0922,6.57,58,81,81,Intermediate,93,5,0,50,3,AI,Wipro,AI Engineer,1
+ST0923,7.87,83,50,92,Intermediate,54,3,1,40,5,Cyber,Wipro,Developer,1
+ST0924,8.17,64,55,92,Intermediate,52,2,1,80,5,Web,TCS,Cloud Engineer,1
+ST0925,8.18,90,54,60,Intermediate,96,4,2,57,1,Cyber,Wipro,Tester,1
+ST0926,9.23,96,59,40,Intermediate,52,5,2,46,5,Cyber,Wipro,Cloud Engineer,1
+ST0927,7.44,72,58,72,Intermediate,54,3,1,57,1,Data,Wipro,Tester,1
+ST0928,6.65,67,43,92,Intermediate,84,1,2,84,2,AI,Wipro,AI Engineer,1
+ST0929,8.23,68,85,90,Advanced,85,0,0,83,5,Data,Infosys,AI Engineer,1
+ST0930,6.04,74,69,72,Intermediate,82,5,1,87,4,Cloud,Wipro,AI Engineer,1
+ST0931,8.05,77,73,72,Intermediate,99,1,2,43,4,Data,Wipro,Cloud Engineer,1
+ST0932,8.05,48,93,70,Intermediate,56,2,1,48,5,Data,Wipro,Data Analyst,1
+ST0933,5.66,45,95,86,Intermediate,88,4,2,85,3,Data,Wipro,Tester,1
+ST0934,6.08,53,93,75,Intermediate,91,1,2,50,3,Cyber,Wipro,Data Analyst,1
+ST0935,8.0,46,49,47,Beginner,91,5,2,41,3,Cloud,Wipro,AI Engineer,1
+ST0936,6.42,51,73,95,Intermediate,82,0,2,75,4,Web,Wipro,Data Analyst,1
+ST0937,6.03,92,47,40,Beginner,61,1,0,41,0,AI,Wipro,Cloud Engineer,0
+ST0938,7.53,64,47,42,Beginner,51,4,2,82,4,Cyber,TCS,Cloud Engineer,1
+ST0939,6.04,75,45,92,Intermediate,68,1,1,90,3,AI,Wipro,Developer,1
+ST0940,9.54,55,97,75,Intermediate,68,2,2,81,1,AI,TCS,AI Engineer,1
+ST0941,8.82,90,70,57,Intermediate,76,4,2,52,1,Data,Wipro,Cloud Engineer,1
+ST0942,9.31,77,60,93,Intermediate,93,0,0,52,0,AI,Infosys,Cloud Engineer,1
+ST0943,9.53,40,63,92,Intermediate,67,2,2,64,4,Cloud,Wipro,Tester,1
+ST0944,5.59,84,42,67,Intermediate,77,5,1,57,3,AI,Wipro,Developer,1
+ST0945,9.48,65,98,63,Intermediate,69,0,2,85,0,Web,TCS,Developer,1
+ST0946,9.05,74,60,46,Intermediate,75,4,2,89,2,Cyber,TCS,Developer,1
+ST0947,7.8,40,63,89,Intermediate,85,1,1,75,3,Web,Infosys,AI Engineer,1
+ST0948,6.12,74,86,76,Intermediate,86,4,1,64,1,Cyber,Wipro,Developer,1
+ST0949,7.82,74,67,75,Intermediate,85,4,2,47,4,Cloud,Infosys,Cloud Engineer,1
+ST0950,8.94,44,63,41,Beginner,73,4,1,63,1,Cloud,Wipro,AI Engineer,1
+ST0951,7.5,64,41,84,Intermediate,88,1,0,100,0,AI,Infosys,Cloud Engineer,1
+ST0952,9.38,88,62,69,Intermediate,90,4,2,93,4,Web,TCS,Developer,1
+ST0953,6.83,45,75,94,Intermediate,50,4,1,100,1,AI,Wipro,Tester,1
+ST0954,6.98,60,47,69,Beginner,81,3,1,45,5,Web,Wipro,Tester,1
+ST0955,7.19,51,90,44,Intermediate,56,4,2,75,5,Web,TCS,Developer,1
+ST0956,8.18,77,65,100,Advanced,58,3,1,50,1,Web,Wipro,Cloud Engineer,1
+ST0957,6.97,77,44,68,Intermediate,53,5,1,86,5,Data,Wipro,Data Analyst,1
+ST0958,5.96,75,62,83,Intermediate,68,2,1,60,0,Cloud,Wipro,Data Analyst,1
+ST0959,5.51,76,49,48,Beginner,73,3,0,76,5,AI,Wipro,Developer,1
+ST0960,8.28,54,99,85,Intermediate,71,3,1,69,0,Web,TCS,Data Analyst,1
+ST0961,6.73,95,70,51,Intermediate,82,1,2,60,4,Data,Wipro,Developer,1
+ST0962,5.89,73,81,100,Advanced,83,1,0,56,5,Cloud,Wipro,Developer,1
+ST0963,6.1,66,44,64,Beginner,84,2,0,44,3,AI,Wipro,AI Engineer,1
+ST0964,8.32,88,100,43,Intermediate,55,0,2,40,2,Cyber,Wipro,Cloud Engineer,1
+ST0965,9.4,46,92,82,Intermediate,55,2,0,45,3,AI,Wipro,Data Analyst,1
+ST0966,9.67,95,90,68,Advanced,53,4,0,42,1,AI,Google,Developer,1
+ST0967,9.06,77,60,83,Intermediate,50,0,1,97,2,AI,TCS,AI Engineer,1
+ST0968,8.95,75,85,60,Intermediate,94,2,0,49,5,Cyber,Wipro,Cloud Engineer,1
+ST0969,7.32,75,76,53,Intermediate,76,2,0,56,4,Data,Wipro,Developer,1
+ST0970,7.32,86,45,79,Intermediate,100,5,2,70,1,Web,TCS,AI Engineer,1
+ST0971,5.86,97,89,86,Advanced,99,0,0,61,2,AI,Wipro,Tester,1
+ST0972,8.91,82,79,65,Intermediate,64,5,0,69,0,Data,Amazon,Tester,1
+ST0973,7.43,73,88,96,Advanced,65,2,0,73,3,AI,TCS,Tester,1
+ST0974,9.81,67,42,87,Intermediate,77,3,0,75,4,Web,Infosys,Tester,1
+ST0975,9.6,72,52,75,Intermediate,69,1,1,64,1,Data,Wipro,Data Analyst,1
+ST0976,7.88,61,61,43,Beginner,78,3,1,43,5,Cloud,Wipro,Cloud Engineer,1
+ST0977,8.23,62,45,63,Beginner,75,1,0,51,4,AI,Wipro,Developer,1
+ST0978,7.88,61,97,89,Advanced,70,0,0,80,3,Data,TCS,AI Engineer,1
+ST0979,5.95,54,46,100,Intermediate,55,0,1,100,4,Cloud,Wipro,AI Engineer,1
+ST0980,9.84,41,49,61,Beginner,68,5,1,64,5,AI,Wipro,Data Analyst,1
+ST0981,8.29,65,85,79,Intermediate,73,1,1,84,2,AI,TCS,Developer,1
+ST0982,9.43,82,48,51,Intermediate,78,2,2,95,2,AI,TCS,Data Analyst,1
+ST0983,9.28,88,91,84,Advanced,53,0,1,61,0,Web,Google,Tester,1
+ST0984,9.75,81,83,83,Advanced,87,2,1,96,5,Cyber,Google,Developer,1
+ST0985,7.43,42,93,71,Intermediate,56,3,2,94,1,Web,TCS,AI Engineer,1
+ST0986,7.92,99,62,85,Advanced,97,4,2,81,2,AI,Infosys,Developer,1
+ST0987,5.71,65,58,83,Intermediate,89,1,1,40,5,Web,Wipro,Developer,1
+ST0988,5.51,62,48,100,Intermediate,52,1,1,72,0,Cyber,Wipro,Developer,1
+ST0989,5.82,59,80,79,Intermediate,56,1,2,96,2,Cyber,Wipro,Data Analyst,1
+ST0990,9.72,62,62,88,Intermediate,98,1,1,76,5,Data,Infosys,Developer,1
+ST0991,7.09,44,42,43,Beginner,76,3,2,40,4,AI,Wipro,AI Engineer,1
+ST0992,7.39,98,98,92,Advanced,85,0,0,64,4,Cloud,Wipro,Tester,1
+ST0993,5.69,84,97,55,Intermediate,80,4,1,83,5,Web,Wipro,Data Analyst,1
+ST0994,8.01,58,59,77,Intermediate,94,2,0,40,0,Cloud,Infosys,Cloud Engineer,1
+ST0995,7.16,94,94,50,Intermediate,71,2,0,50,1,Data,Wipro,Developer,1
+ST0996,7.67,64,60,56,Intermediate,58,3,0,46,2,Cloud,Wipro,Tester,1
+ST0997,6.31,43,80,51,Beginner,92,4,2,54,1,Web,Wipro,Tester,1
+ST0998,9.27,44,40,87,Beginner,100,0,2,81,0,Cloud,Infosys,Tester,1
+ST0999,6.57,80,88,74,Advanced,85,3,2,55,2,AI,Wipro,Developer,1
+ST1000,5.89,65,68,54,Intermediate,100,1,2,58,0,Data,Wipro,Tester,1
+S1001,9.16,68,96,60,89,95,4,2,92,5,AI,Microsoft,Software Engineer,Yes
+S1002,9.29,95,71,70,67,92,2,2,61,4,AI,Microsoft,Software Engineer,Yes
+S1003,7.51,93,62,79,78,95,2,3,87,3,Data,Microsoft,Data Scientist,Yes
+S1004,8.8,68,83,98,60,79,2,2,60,4,Cloud,Microsoft,Data Scientist,Yes
+S1005,8.99,82,86,63,83,81,5,3,78,4,Cloud,Microsoft,Data Scientist,Yes
+S1006,8.55,88,74,80,91,91,2,2,62,1,Web,IBM,Application Developer,Yes
+S1007,8.28,80,75,81,61,81,4,0,71,4,Cloud,IBM,Application Developer,Yes
+S1008,9.19,73,67,92,87,78,4,1,70,2,AI,IBM,Application Developer,Yes
+S1009,7.04,70,89,62,95,79,3,0,78,2,Cyber,IBM,Application Developer,Yes
+S1010,9.31,95,62,91,79,95,5,0,79,5,Cyber,IBM,Application Developer,Yes
+S1011,7.77,77,69,85,64,78,6,2,89,3,AI,Oracle,Database Developer,Yes
+S1012,7.58,79,90,94,67,93,2,1,95,3,Web,Oracle,Database Developer,Yes
+S1013,8.02,82,64,70,63,81,6,0,79,2,AI,Oracle,Database Developer,Yes
+S1014,9.66,82,84,75,87,96,6,3,65,4,Web,Oracle,Database Developer,Yes
+S1015,7.77,81,64,94,100,98,3,2,97,3,Cyber,Oracle,Database Developer,Yes
+S1016,7.01,62,79,99,92,100,3,2,87,1,Web,Capgemini,Analyst,Yes
+S1017,8.61,95,77,89,100,69,5,0,93,3,Data,Capgemini,Analyst,Yes
+S1018,7.33,66,92,72,74,78,6,0,68,2,Cloud,Capgemini,Analyst,Yes
+S1019,7.28,61,79,97,92,80,2,3,66,3,Cloud,Capgemini,Analyst,Yes
+S1020,8.36,89,71,77,80,93,2,3,91,1,Data,Capgemini,Analyst,Yes
+S1021,7.65,74,71,63,60,91,3,2,88,3,Cyber,Cognizant,Programmer Analyst,Yes
+S1022,7.61,70,90,98,78,76,3,3,100,5,Cyber,Cognizant,Programmer Analyst,Yes
+S1023,9.52,62,87,91,91,68,3,3,60,2,Web,Cognizant,Programmer Analyst,Yes
+S1024,8.63,98,90,71,96,79,2,2,90,2,Data,Cognizant,Programmer Analyst,Yes
+S1025,7.94,70,70,95,90,85,4,1,62,1,Data,Cognizant,Programmer Analyst,Yes
+S1026,7.36,82,86,78,92,86,6,0,85,4,Cyber,Accenture,Associate Software Engineer,Yes
+S1027,8.99,87,88,100,70,81,2,0,90,3,Data,Accenture,Associate Software Engineer,Yes
+S1028,9.52,96,90,81,69,87,2,3,82,1,Web,Accenture,Associate Software Engineer,Yes
+S1029,7.32,91,88,81,88,74,6,1,87,3,Cloud,Accenture,Associate Software Engineer,Yes
+S1030,7.14,68,77,86,60,100,3,1,88,1,Data,Accenture,Associate Software Engineer,Yes
+S1031,8.16,93,75,96,64,93,6,1,63,2,Cyber,Deloitte,Consultant,Yes
+S1032,7.42,84,86,85,83,77,4,2,98,1,AI,Deloitte,Consultant,Yes
+S1033,7.78,76,80,95,67,73,4,2,64,5,Cloud,Deloitte,Consultant,Yes
+S1034,8.26,99,86,98,68,95,2,2,85,1,Data,Deloitte,Consultant,Yes
+S1035,9.11,98,71,85,83,98,5,2,86,5,Data,Deloitte,Consultant,Yes
+S1036,7.55,84,85,90,77,66,2,0,100,5,Cyber,HCL,Software Engineer,Yes
+S1037,9.72,65,77,66,70,82,3,1,69,5,AI,HCL,Software Engineer,Yes
+S1038,9.75,99,93,78,97,74,4,3,62,4,Cloud,HCL,Software Engineer,Yes
+S1039,8.21,72,80,91,95,98,3,1,89,3,Data,HCL,Software Engineer,Yes
+S1040,7.35,98,79,73,81,73,4,2,96,4,Cyber,HCL,Software Engineer,Yes
+S1041,7.4,65,90,96,96,86,3,0,93,3,Data,Tech Mahindra,System Engineer,Yes
+S1042,7.77,87,100,95,67,84,4,3,75,3,Cyber,Tech Mahindra,System Engineer,Yes
+S1043,8.08,97,99,86,96,83,2,1,65,2,Cyber,Tech Mahindra,System Engineer,Yes
+S1044,8.77,98,84,78,79,100,2,0,96,1,Cloud,Tech Mahindra,System Engineer,Yes
+S1045,9.68,80,91,77,65,86,5,1,78,5,Cloud,Tech Mahindra,System Engineer,Yes
+S1046,8.83,82,63,94,91,92,6,3,93,5,Cloud,Zoho,Software Developer,Yes
+S1047,8.31,73,63,63,61,66,3,3,96,1,AI,Zoho,Software Developer,Yes
+S1048,9.17,92,84,94,74,88,5,1,64,5,AI,Zoho,Software Developer,Yes
+S1049,8.89,81,95,70,72,91,6,1,81,1,Web,Zoho,Software Developer,Yes
+S1050,8.28,95,62,63,69,84,3,3,96,1,Cyber,Zoho,Software Developer,Yes
